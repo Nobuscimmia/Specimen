@@ -1,0 +1,384 @@
+1|Botanische Kartei
+2|Katalog
+3|Einstellungen
+4|Zurück
+5|Katalog
+6|1 Karte
+7|{n} Karten
+8|Nach Name, Familie oder Ort suchen
+9|Neue Pflanze
+10|Die Kartei ist leer
+11|Fotografiere eine Pflanze: Specimen bestimmt sie und legt ihre Karte an.
+12|Keine Karte passt zur Suche.
+13|Zuerst die Erkennung einrichten
+14|Du brauchst zwei kostenlose persönliche Schlüssel, einen für Pl@ntNet und einen für Gemini. Ohne Schlüssel kannst du Karten von Hand anlegen.
+15|Einstellungen öffnen
+16|Geprüft
+17|Ganze Pflanze
+18|Blatt
+19|Blüte
+20|Frucht
+21|Rinde
+22|Neue Pflanze
+23|Mehrere Ansichten derselben Pflanze ergeben eine sicherere Bestimmung. Ein Foto genügt für den Anfang; Blüte oder Frucht helfen am meisten.
+24|Foto hinzufügen
+25|Foto entfernen
+26|Ort
+27|Z. B. Botanischer Garten, Berlin
+28|Datum
+29|Bestimmen
+30|Von Hand eingeben
+31|Füge mindestens ein Foto hinzu.
+32|Zum Bestimmen werden die Schlüssel in den Einstellungen gebraucht. Du kannst die Art von Hand eingeben.
+33|Abbrechen
+34|Bestimmung läuft
+35|Pl@ntNet vergleicht die Fotos
+36|Das Bildmodell prüft das Ergebnis
+37|Schlüssel fehlt
+38|fehlgeschlagen
+39|Ergebnis
+40|Beide Systeme stimmen überein
+41|Pl@ntNet und das Bildmodell nennen dieselbe Art. Prüfe die Fotos trotzdem, bevor du bestätigst.
+42|Die beiden Systeme stimmen nicht überein
+43|Füge weitere Fotos hinzu oder wähle selbst die richtige Art aus den Vorschlägen.
+44|Nur Pl@ntNet
+45|Die Prüfung durch das Bildmodell ist nicht verfügbar: Das Ergebnis wurde kein zweites Mal geprüft.
+46|Nur Bildmodell
+47|Pl@ntNet hat keine Kandidaten geliefert: Der Vorschlag stammt aus nur einem System und ist weniger zuverlässig.
+48|Keine Art erkannt
+49|Versuche es mit schärferen, näheren Fotos oder gib den Namen von Hand ein.
+50|Laut Bildmodell ist das Motiv möglicherweise keine Pflanze.
+51|Vorgeschlagene Arten
+53|Vorschlag des Bildmodells
+54|Prüfung durch das Bildmodell
+55|Genannte Art
+56|Angegebene Sicherheit
+57|Beobachtete Merkmale
+58|Zweifel
+59|Heute verbleibende Pl@ntNet-Bestimmungen: {n}
+60|Weitere Fotos hinzufügen
+61|Bestätigen und Karte anlegen
+62|Wähle eine Art, um fortzufahren.
+63|Keine davon
+64|Wissenschaftlicher Name
+65|Z. B. Quercus robur
+66|Karte nicht gefunden.
+67|Drucken oder als PDF speichern
+68|Löschen
+69|Karte {n} löschen? Ihre Fotos werden entfernt.
+70|Karte gelöscht.
+71|Familie
+72|Systematik
+73|Reich
+74|Klasse
+75|Ordnung
+76|Familie
+77|Gattung
+78|Art
+79|Beschreibung
+80|Morphologie
+81|Wuchsform
+82|Höhe
+83|Blätter
+84|Blüten
+85|Früchte
+86|Rinde
+87|Ökologie
+88|Lebensraum
+89|Verbreitung
+90|Blütezeit
+91|Verwendung
+92|Giftigkeit
+93|Mensch
+94|Tiere
+95|Unzureichende Daten
+96|Giftigkeitsstufen stammen nur aus geprüften Datenbanken, nie von künstlicher Intelligenz. „Unzureichende Daten“ bedeutet nicht, dass die Pflanze ungefährlich ist.
+97|Beobachtung
+98|Datum
+99|Ort
+100|Notizen
+101|Persönliche Notizen
+102|Zuverlässigkeit
+104|Bildmodell
+105|stimmt überein
+106|nannte {name}
+107|nicht ausgeführt
+108|Vom Nutzer geprüft
+109|Art von Hand eingegeben
+110|Erwogene Alternativen
+111|Quellen
+112|Beschreibende Texte erzeugt mit {model}
+113|Die Texte der Karte werden geschrieben…
+114|Die beschreibenden Texte sind in dieser Sprache noch nicht vorhanden.
+115|Texte auf Deutsch erzeugen
+116|Texte neu erzeugen
+117|Zum Erzeugen der Texte wird der Gemini-Schlüssel in den Einstellungen gebraucht.
+118|Softwaregestützte Bestimmung: Sie ersetzt nicht das Urteil eines Botanikers, Arztes, Tierarztes oder einer Giftnotrufzentrale.
+119|Gespeichert
+120|Einstellungen
+121|Sprache
+122|Sprache der Oberfläche und der Texte neuer Karten.
+123|Persönliche Schlüssel
+124|Specimen ist kostenlos und hat keine eigenen Server: Die Erkennung nutzt deinen eigenen kostenlosen Zugang zu den beiden Diensten. Die Schlüssel bleiben nur auf diesem Gerät.
+125|Pl@ntNet-Schlüssel
+126|Lege auf my.plantnet.org ein kostenloses Konto an, öffne den Bereich für API-Schlüssel und füge den Schlüssel hier ein. Der kostenlose Tarif erlaubt 500 Bestimmungen pro Tag.
+127|my.plantnet.org öffnen
+128|Gemini-Schlüssel
+129|Melde dich mit einem Google-Konto bei Google AI Studio an, erstelle einen API-Schlüssel und füge ihn hier ein. Die kostenlose Stufe hat Tageslimits.
+130|Google AI Studio öffnen
+131|Gemini-Modell
+132|Behalte den vorgeschlagenen Wert oder aktualisiere die Liste und wähle ein anderes Modell.
+133|Liste aktualisieren
+134|Testen
+135|Der Schlüssel funktioniert.
+136|Gib zuerst den Schlüssel ein.
+137|Verfügbare Modelle: {n}.
+138|Anzeigen
+139|Verbergen
+140|Datenschutz
+141|Die Fotos, die du bestimmen lässt, werden an Pl@ntNet und an Google gesendet. In der kostenlosen Gemini-Stufe darf Google die gesendeten Daten zur Verbesserung seiner Produkte nutzen. Der Katalog bleibt auf deinem Gerät.
+142|Über
+143|Specimen {version} — kostenlos, ohne Werbung.
+144|Einstellungen gespeichert.
+145|Baum
+146|Strauch
+147|Kraut
+148|Kletterpflanze
+149|Sukkulente
+150|Farn
+151|Gras
+152|Wasserpflanze
+153|Andere
+154|Gruppieren nach
+155|Keine Gruppen
+156|Familie
+157|Pflanzentyp
+158|Ort
+159|Sammlung
+160|Familie nicht angegeben
+161|Typ nicht angegeben
+162|Ort nicht angegeben
+163|Keine Sammlung
+164|Sortieren nach
+165|Neueste
+166|Älteste
+167|Trivialname
+168|Lateinischer Name
+169|Beobachtungsdatum
+170|Sammlungen
+171|Alle
+172|Verwalten
+173|Sammlungen
+174|Sammlungen sind deine eigenen Kategorien: Eine Karte kann in mehreren Sammlungen liegen.
+175|Neue Sammlung
+176|Z. B. Gartenpflanzen
+177|Hinzufügen
+178|Name der Sammlung
+179|Du hast noch keine Sammlung angelegt.
+180|Eine Sammlung mit diesem Namen gibt es schon.
+181|Sammlung „{name}“ löschen? Die Karten werden nicht entfernt.
+182|Bearbeiten
+183|Karte bearbeiten
+184|Namen und Typ
+185|Wenn du den wissenschaftlichen Namen änderst, wird die Karte als von Hand korrigiert markiert.
+186|Trivialname
+187|Autor
+188|Pflanzentyp
+189|Nicht angegeben
+190|Fotos
+191|Das erste Foto ist das Titelbild der Karte. Höchstens 10 Fotos.
+192|Pflanzenteil
+193|Titelbild
+194|Als Titelbild verwenden
+195|Texte auf Deutsch
+196|Änderungen gelten für diese Sprache. Beim erneuten Erzeugen der Texte von der Karte aus werden sie überschrieben.
+197|Änderungen speichern
+198|ja, es war {name}
+199|Texte von Hand bearbeitet
+200|Sicherung
+201|Die Sicherungsdatei enthält Karten, Fotos und Sammlungen, nicht die Schlüssel. Beim Import auf einem anderen Gerät bleibt von jeder Karte die zuletzt bearbeitete Fassung.
+202|Katalog exportieren
+203|Sicherung importieren
+204|Sicherung erstellt. Karten: {n}.
+205|Import abgeschlossen: {added} neu, {updated} aktualisiert, {skipped} schon vorhanden.
+206|Diese Datei ist keine Specimen-Sicherung.
+207|Der Export ist auf diesem Gerät nicht verfügbar.
+208|Die Sicherungsdatei kann nicht geschrieben werden.
+209|Laut Quelle ungiftig
+210|Schwach giftig
+211|Giftig
+212|Stark giftig
+213|Sehr stark giftig
+214|Giftig, Stärke unbekannt
+215|Allergen
+216|Hautreizend
+217|Phototoxisch
+218|Krebserregend
+219|Leberschädigend
+220|Anregend
+221|Östrogen wirksam
+222|Zytotoxisch
+223|Nur bei Befall giftig
+224|Katze
+225|Hund
+226|Pferd
+227|Rinder
+228|Schweine
+229|Bezieht sich auf: {list}
+230|Nur wild wachsende Pflanzen
+231|Giftige Teile
+232|Giftstoffe
+233|Quelle
+235|geführt als {name}
+236|Art nicht in der TPPT-Datenbank, die die Giftpflanzen Mitteleuropas abdeckt. Dass sie fehlt, bedeutet nicht, dass die Pflanze ungefährlich ist.
+237|Andere Arten der Gattung {genus} sind aufgeführt: Vorsicht.
+238|Die Stufen stammen nur aus der genannten Quelle, nie von künstlicher Intelligenz, und gelten nur bei richtig bestimmter Art. Bei Verschlucken oder Kontakt wende dich an einen Arzt, Tierarzt oder eine Giftnotrufzentrale.
+239|Andere Wirkungen, ohne Stufe
+240|Giftigkeit für den Menschen
+241|Giftigkeitsdaten: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, Schweiz. Freie Nutzung mit Quellenangabe; kommerzielle Nutzung erfordert die Erlaubnis von Agroscope.
+243|Als PDF exportieren
+244|Wähle, was gedruckt wird und in welchem Format: Die Vorschau zeigt die Seiten so, wie sie herauskommen.
+245|Format
+246|Vollständige Karte, für den Ringordner
+247|Vollständige Karte, kompakt
+248|Karteikarte, Vorder- und Rückseite
+249|Karten
+250|Ganzer Katalog
+251|Unterteilen nach
+252|Deckblatt
+253|Register
+254|Nach Trivialname
+255|Nach lateinischem Namen
+256|Trennblätter zwischen Gruppen
+257|PDF erstellen
+258|Drucken oder als PDF speichern
+259|Zu exportierende Karten: {cards}.
+260|Vorschau
+261|PDF gespeichert.
+262|Der Android-Druckdialog öffnet sich: Wähle „Als PDF speichern“ oder einen Drucker.
+263|Gestützte Bestimmung: Sie ersetzt keinen Fachmann.
+264|Art nicht in der TPPT-Datenbank: Das Fehlen bedeutet nicht, dass sie ungefährlich ist.
+265|Das PDF kann nicht erstellt werden.
+266|Was giftig ist
+267|(Anmerkung der Quelle zur Gattung {genus})
+268|Hauptgiftstoff
+269|im Gemisch
+270|Nebengiftstoff
+271|Synchronisierung
+272|Führt den Katalog dieses PCs mit dem des Telefons zusammen, direkt über das heimische WLAN und ohne Umweg über das Internet. Von jeder Karte bleibt die zuletzt bearbeitete Fassung.
+273|Synchronisierung starten
+274|Stoppen
+275|Adresse des PCs
+276|Code
+277|Kein Netzwerk gefunden: Verbinde den PC mit dem WLAN.
+278|Öffne auf dem Telefon Einstellungen, Synchronisierung, und gib Adresse und Code ein. PC und Telefon müssen im selben Netzwerk sein. Der Dienst schaltet sich nach {minutes} Minuten von selbst ab. Beim ersten Mal fragt Windows möglicherweise nach der Netzwerkfreigabe.
+279|Telefon verbunden. Karten werden gesendet: {n}…
+280|Synchronisierung abgeschlossen. Vom Telefon empfangene Karten: {n}.
+281|Führt den Katalog dieses Telefons mit dem des PCs zusammen, im selben WLAN. Öffne auf dem PC Einstellungen, Synchronisierung, und drücke „Starten“: Adresse und Code zum Eingeben erscheinen dort.
+282|Mit dem PC synchronisieren
+283|Synchronisierung läuft…
+284|Synchronisierung abgeschlossen. Empfangene Karten: {received}; gesendete: {sent}.
+285|Synchronisierung gestoppt: Fünf falsche Codes sind eingegangen. Starte sie neu, um einen neuen Code zu erhalten.
+286|Synchronisierung abgeschaltet: Die Zeit ist abgelaufen.
+287|Die Synchronisierung ist auf dem PC nicht mehr aktiv. Starte sie neu und nutze den neuen Code.
+288|Ungültige Adresse. Nutze die auf dem PC angezeigte, zum Beispiel 192.168.1.20.
+289|Falscher Code. Prüfe die sechs Ziffern, die der PC anzeigt.
+290|Der PC ist nicht erreichbar. Prüfe, ob die Synchronisierung gestartet ist und beide Geräte im selben WLAN sind.
+291|Der PC hat unerwartet geantwortet. Prüfe, ob beide Apps dieselbe Version haben.
+292|Der Synchronisierungsport ist schon belegt: Schließe andere Specimen-Fenster und versuche es erneut.
+293|Die Synchronisierung kann auf diesem PC nicht gestartet werden.
+294|Ein unerwarteter Fehler ist aufgetreten.
+295|Verbindung fehlgeschlagen. Prüfe das Netzwerk und versuche es erneut.
+296|Der Dienst hat nicht rechtzeitig geantwortet. Versuche es erneut.
+297|Dieses Bild kann nicht gelesen werden.
+298|Pl@ntNet hat den Schlüssel abgelehnt. Prüfe ihn in den Einstellungen.
+299|Tageslimit von Pl@ntNet erreicht. Versuche es morgen erneut.
+300|Pl@ntNet hat nicht richtig geantwortet. Versuche es später erneut.
+301|Gemini hat den Schlüssel abgelehnt. Prüfe ihn in den Einstellungen.
+302|Das Gemini-Modell existiert nicht oder ist nicht verfügbar. Wähle es in den Einstellungen neu.
+303|Gemini-Limit erreicht. Versuche es später erneut.
+304|Gemini ist gerade überlastet, auch bei den Reservemodellen. Versuche es in ein paar Minuten erneut.
+305|Google erlaubt die kostenlose Nutzung von Gemini mit diesem Schlüssel an deinem Standort nicht. Nötig ist ein Schlüssel mit aktivierter Abrechnung.
+306|Gemini hat nicht richtig geantwortet. Versuche es später erneut.
+307|Gemini hat eine unlesbare Antwort gegeben. Versuche es erneut.
+308|Die Daten können auf diesem Gerät nicht gespeichert werden.
+309|Für später speichern
+310|Bei den noch zu bestimmenden Pflanzen gespeichert.
+311|Du bist offline. Speichere die Fotos für später und bestimme sie, wenn du wieder Netz hast.
+312|Zu bestimmen
+313|Ohne Namen gespeicherte Fotos. Öffne eines, wenn du online bist, um es zu bestimmen.
+314|Meinen Standort verwenden
+315|Standort entfernen
+316|Standort wird gesucht…
+317|Koordinaten
+318|Auf der Karte öffnen
+319|Standort nicht verfügbar. Prüfe, ob die Ortung eingeschaltet und für Specimen erlaubt ist.
+320|Schritt-für-Schritt-Anleitung
+321|Die zwei kostenlosen Schlüssel holen
+322|Das dauert etwa fünf Minuten und ist nur einmal nötig. Du brauchst eine E-Mail-Adresse und ein Google-Konto.
+323|Schlüssel 1 — Pl@ntNet
+324|Öffne my.plantnet.org und lege mit deiner E-Mail-Adresse ein kostenloses Konto an.
+325|Bestätige die E-Mail, die du erhältst, und melde dich an.
+326|Öffne in deinem Konto den Bereich für API-Schlüssel und kopiere deinen Schlüssel: eine lange Folge aus Buchstaben und Ziffern.
+327|Füge ihn hier ein und drücke Testen.
+328|Schlüssel 2 — Gemini
+329|Öffne Google AI Studio und melde dich mit einem Google-Konto an. Google verlangt ein Mindestalter von 18 Jahren.
+330|Öffne die Seite für API-Schlüssel und erstelle einen neuen Schlüssel. Für die kostenlose Stufe ist keine Zahlung nötig.
+331|Kopiere den Schlüssel, füge ihn hier ein und drücke Testen.
+332|Beide Schlüssel sind gespeichert. Du kannst deine erste Pflanze bestimmen.
+333|Die Schlüssel sind persönlich: Gib sie niemandem. Sie bleiben nur auf diesem Gerät.
+334|Giftig für
+335|Alle Pflanzen
+336|Menschen
+337|Quiz
+338|Vergleichen
+339|Glossar
+340|Fragen aus deinen eigenen Karten. Funktioniert offline.
+341|Das Quiz braucht mindestens 4 bestimmte Karten.
+342|Welche Pflanze ist das?
+343|Zu welcher Familie gehört {name}?
+344|Wie giftig ist {name} laut Quelle für den Menschen?
+345|Frage {n} von {total}
+346|Richtig.
+347|Falsch. Die Antwort lautet: {answer}
+348|Weiter
+349|Ergebnis: {score} von {total}
+350|Neues Quiz
+351|Karte öffnen
+352|Wähle zwei Karten: Unterschiedliche Zeilen sind hervorgehoben.
+353|Karte wählen
+354|Zum Vergleichen sind mindestens 2 Karten nötig.
+355|Begriff suchen
+356|Das Glossar gibt es nur auf Italienisch und Englisch.
+357|Quellen und Zitat
+358|Die beschreibenden Texte stammen von künstlicher Intelligenz: Prüfe sie anhand dieser Quellen, bevor du sie zitierst.
+359|Zitat
+360|Kopieren
+361|Kopiert.
+362|Specimen-Karte Nr. {number}
+363|Beobachtung: {when}
+364|Bestimmung: {method}
+365|Giftigkeit: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Abgerufen am {date}
+367|Übersicht und Tabelle der Arten
+368|Beobachtungsbericht
+369|Arten
+370|Familien
+371|Giftig für Mensch oder Tier
+372|Zeitraum
+373|Tabelle exportieren (CSV)
+374|Eine Tabelle aller Karten für Excel oder eine andere Tabellenkalkulation.
+375|Tabelle erstellt. Zeilen: {n}.
+376|Feldnotizen
+377|Blühend
+378|Mit Früchten
+379|Geschätzte Höhe
+380|Z. B. 1,5 m
+381|Beobachteter Lebensraum
+382|Wald
+383|Wiese
+384|Feuchtgebiet oder Wasser
+385|Kulturland
+386|Garten oder Stadt
+387|Felsen oder Mauern
+388|Küste oder Dünen

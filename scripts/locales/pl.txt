@@ -1,0 +1,384 @@
+1|Kartoteka botaniczna
+2|Katalog
+3|Ustawienia
+4|Wstecz
+5|Katalog
+6|1 karta
+7|Karty: {n}
+8|Szukaj według nazwy, rodziny lub miejsca
+9|Nowa roślina
+10|Kartoteka jest pusta
+11|Sfotografuj roślinę: Specimen ją rozpozna i przygotuje kartę.
+12|Żadna karta nie pasuje do wyszukiwania.
+13|Najpierw skonfiguruj rozpoznawanie
+14|Potrzebne są dwa bezpłatne klucze osobiste: do Pl@ntNet i do Gemini. Bez kluczy można tworzyć karty ręcznie.
+15|Otwórz ustawienia
+16|Zweryfikowana
+17|Cała roślina
+18|Liść
+19|Kwiat
+20|Owoc
+21|Kora
+22|Nowa roślina
+23|Kilka ujęć tej samej rośliny daje pewniejsze oznaczenie. Na początek wystarczy jedno zdjęcie; najbardziej pomaga kwiat lub owoc.
+24|Dodaj zdjęcie
+25|Usuń zdjęcie
+26|Miejsce
+27|Np. Ogród botaniczny, Kraków
+28|Data
+29|Rozpoznaj
+30|Wpisz ręcznie
+31|Dodaj co najmniej jedno zdjęcie.
+32|Do rozpoznawania potrzebne są klucze w ustawieniach. Gatunek można wpisać ręcznie.
+33|Anuluj
+34|Rozpoznawanie
+35|Pl@ntNet porównuje zdjęcia
+36|Model wizyjny sprawdza wynik
+37|brak klucza
+38|nie powiodło się
+39|Wynik
+40|Oba systemy są zgodne
+41|Pl@ntNet i model wizyjny wskazują ten sam gatunek. Mimo to sprawdź zdjęcia przed potwierdzeniem.
+42|Systemy nie są zgodne
+43|Dodaj więcej zdjęć albo samodzielnie wybierz właściwy gatunek spośród propozycji.
+44|Tylko Pl@ntNet
+45|Sprawdzenie przez model wizyjny jest niedostępne: wynik nie został zweryfikowany po raz drugi.
+46|Tylko model wizyjny
+47|Pl@ntNet nie zwrócił kandydatów: propozycja pochodzi z jednego systemu i jest mniej wiarygodna.
+48|Nie rozpoznano gatunku
+49|Spróbuj z ostrzejszymi zdjęciami z bliska albo wpisz nazwę ręcznie.
+50|Według modelu wizyjnego obiekt może nie być rośliną.
+51|Proponowane gatunki
+53|Propozycja modelu wizyjnego
+54|Sprawdzenie przez model wizyjny
+55|Wskazany gatunek
+56|Deklarowana pewność
+57|Zaobserwowane cechy
+58|Wątpliwości
+59|Pozostałe dziś rozpoznania Pl@ntNet: {n}
+60|Dodaj więcej zdjęć
+61|Potwierdź i utwórz kartę
+62|Wybierz gatunek, aby kontynuować.
+63|Żaden z nich
+64|Nazwa naukowa
+65|Np. Quercus robur
+66|Nie znaleziono karty.
+67|Drukuj lub zapisz jako PDF
+68|Usuń
+69|Usunąć kartę {n}? Jej zdjęcia zostaną skasowane.
+70|Karta usunięta.
+71|Rodzina
+72|Klasyfikacja
+73|Królestwo
+74|Klasa
+75|Rząd
+76|Rodzina
+77|Rodzaj
+78|Gatunek
+79|Opis
+80|Morfologia
+81|Pokrój
+82|Wysokość
+83|Liście
+84|Kwiaty
+85|Owoce
+86|Kora
+87|Ekologia
+88|Siedlisko
+89|Występowanie
+90|Kwitnienie
+91|Zastosowania
+92|Toksyczność
+93|Ludzie
+94|Zwierzęta
+95|Niewystarczające dane
+96|Poziomy toksyczności pochodzą wyłącznie ze sprawdzonych baz danych, nigdy ze sztucznej inteligencji. „Niewystarczające dane” nie oznacza, że roślina jest bezpieczna.
+97|Obserwacja
+98|Data
+99|Miejsce
+100|Notatki
+101|Notatki osobiste
+102|Wiarygodność
+104|Model wizyjny
+105|zgodny
+106|wskazał {name}
+107|nie uruchomiono
+108|Zweryfikowane przez użytkownika
+109|Gatunek wpisany ręcznie
+110|Rozważane alternatywy
+111|Źródła
+112|Teksty opisowe wygenerowane przez {model}
+113|Pisanie tekstów karty…
+114|Teksty opisowe nie są jeszcze dostępne w tym języku.
+115|Wygeneruj teksty po polsku
+116|Wygeneruj teksty ponownie
+117|Do generowania tekstów potrzebny jest klucz Gemini w ustawieniach.
+118|Rozpoznanie wspomagane programem: nie zastępuje opinii botanika, lekarza, weterynarza ani ośrodka toksykologicznego.
+119|Zapisano
+120|Ustawienia
+121|Język
+122|Język interfejsu i tekstów nowych kart.
+123|Klucze osobiste
+124|Specimen jest bezpłatny i nie ma własnych serwerów: rozpoznawanie korzysta z twojego bezpłatnego dostępu do obu usług. Klucze pozostają tylko na tym urządzeniu.
+125|Klucz Pl@ntNet
+126|Załóż bezpłatne konto na my.plantnet.org, otwórz sekcję kluczy API i wklej klucz tutaj. Bezpłatny plan pozwala na 500 rozpoznań dziennie.
+127|Otwórz my.plantnet.org
+128|Klucz Gemini
+129|Zaloguj się do Google AI Studio kontem Google, utwórz klucz API i wklej go tutaj. Bezpłatny poziom ma dzienne limity.
+130|Otwórz Google AI Studio
+131|Model Gemini
+132|Zostaw sugerowaną wartość albo odśwież listę i wybierz inny model.
+133|Odśwież listę
+134|Sprawdź
+135|Klucz działa.
+136|Najpierw wpisz klucz.
+137|Dostępne modele: {n}.
+138|Pokaż
+139|Ukryj
+140|Prywatność
+141|Rozpoznawane zdjęcia są wysyłane do Pl@ntNet i do Google. Na bezpłatnym poziomie Gemini Google może używać przesłanych danych do ulepszania swoich produktów. Katalog pozostaje na twoim urządzeniu.
+142|O programie
+143|Specimen {version} — bezpłatny, bez reklam.
+144|Ustawienia zapisane.
+145|Drzewo
+146|Krzew
+147|Roślina zielna
+148|Pnącze
+149|Sukulent
+150|Paproć
+151|Trawa
+152|Roślina wodna
+153|Inne
+154|Grupuj według
+155|Bez grup
+156|Rodzina
+157|Typ rośliny
+158|Miejsce
+159|Kolekcja
+160|Nie podano rodziny
+161|Nie podano typu
+162|Nie podano miejsca
+163|Bez kolekcji
+164|Sortuj według
+165|Najnowsze
+166|Najstarsze
+167|Nazwa zwyczajowa
+168|Nazwa łacińska
+169|Data obserwacji
+170|Kolekcje
+171|Wszystkie
+172|Zarządzaj
+173|Kolekcje
+174|Kolekcje to twoje własne kategorie: karta może należeć do kilku kolekcji.
+175|Nowa kolekcja
+176|Np. Rośliny ogrodowe
+177|Dodaj
+178|Nazwa kolekcji
+179|Nie masz jeszcze żadnej kolekcji.
+180|Kolekcja o tej nazwie już istnieje.
+181|Usunąć kolekcję „{name}”? Karty nie zostaną skasowane.
+182|Edytuj
+183|Edytuj kartę
+184|Nazwy i typ
+185|Po zmianie nazwy naukowej karta zostanie oznaczona jako poprawiona ręcznie.
+186|Nazwa zwyczajowa
+187|Autor
+188|Typ rośliny
+189|Nie podano
+190|Zdjęcia
+191|Pierwsze zdjęcie jest okładką karty. Najwyżej 10 zdjęć.
+192|Część rośliny
+193|Okładka
+194|Ustaw jako okładkę
+195|Teksty po polsku
+196|Zmiany dotyczą tego języka. Ponowne wygenerowanie tekstów z karty je nadpisze.
+197|Zapisz zmiany
+198|tak, było {name}
+199|Teksty edytowane ręcznie
+200|Kopia zapasowa
+201|Plik kopii zawiera karty, zdjęcia i kolekcje, bez kluczy. Po zaimportowaniu na innym urządzeniu z każdej karty zostaje wersja edytowana najpóźniej.
+202|Eksportuj katalog
+203|Importuj kopię
+204|Utworzono kopię. Karty: {n}.
+205|Import zakończony: nowe {added}, zaktualizowane {updated}, już obecne {skipped}.
+206|Ten plik nie jest kopią zapasową Specimen.
+207|Eksport nie jest dostępny na tym urządzeniu.
+208|Nie można zapisać pliku kopii.
+209|Nietoksyczna według źródła
+210|Słabo toksyczna
+211|Toksyczna
+212|Silnie toksyczna
+213|Bardzo silnie toksyczna
+214|Toksyczna, siła nieznana
+215|Alergizująca
+216|Drażniąca skórę
+217|Fototoksyczna
+218|Rakotwórcza
+219|Toksyczna dla wątroby
+220|Pobudzająca
+221|Estrogenna
+222|Cytotoksyczna
+223|Toksyczna tylko po porażeniu
+224|kot
+225|pies
+226|koń
+227|bydło
+228|świnie
+229|Dotyczy: {list}
+230|Tylko rośliny dziko rosnące
+231|Części toksyczne
+232|Toksyny
+233|Źródło
+235|ujęta jako {name}
+236|Gatunku nie ma w bazie TPPT, która obejmuje rośliny trujące Europy Środkowej. Brak na liście nie oznacza, że roślina jest bezpieczna.
+237|Inne gatunki rodzaju {genus} są na liście: zachowaj ostrożność.
+238|Poziomy pochodzą wyłącznie ze wskazanego źródła, nigdy ze sztucznej inteligencji, i obowiązują tylko przy poprawnie oznaczonym gatunku. W razie spożycia lub kontaktu skontaktuj się z lekarzem, weterynarzem lub ośrodkiem toksykologicznym.
+239|Inne działania, bez poziomu
+240|Toksyczność dla ludzi
+241|Dane o toksyczności: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, Szwajcaria. Wolne użycie z podaniem źródła; użycie komercyjne wymaga zgody Agroscope.
+243|Eksport do PDF
+244|Wybierz, co wydrukować i w jakim formacie: podgląd pokazuje strony tak, jak wyjdą.
+245|Format
+246|Pełna karta, do segregatora
+247|Pełna karta, kompaktowa
+248|Fiszka, przód i tył
+249|Karty
+250|Cały katalog
+251|Podziel według
+252|Okładka
+253|Indeks
+254|Według nazwy zwyczajowej
+255|Według nazwy łacińskiej
+256|Przekładki między grupami
+257|Utwórz PDF
+258|Drukuj lub zapisz jako PDF
+259|Karty do eksportu: {cards}.
+260|Podgląd
+261|PDF zapisany.
+262|Otworzy się ekran drukowania Androida: wybierz „Zapisz jako PDF” albo drukarkę.
+263|Rozpoznanie wspomagane: nie zastępuje specjalisty.
+264|Gatunku nie ma w bazie TPPT: brak nie oznacza, że jest bezpieczny.
+265|Nie można utworzyć PDF.
+266|Co jest toksyczne
+267|(uwaga źródła o rodzaju {genus})
+268|główna toksyna
+269|w mieszaninie
+270|toksyna poboczna
+271|Synchronizacja
+272|Łączy katalog tego komputera z katalogiem telefonu, bezpośrednio przez domową sieć Wi-Fi, bez internetu. Z każdej karty zostaje wersja edytowana najpóźniej.
+273|Uruchom synchronizację
+274|Zatrzymaj
+275|Adres komputera
+276|Kod
+277|Nie znaleziono sieci: połącz komputer z Wi-Fi.
+278|W telefonie otwórz Ustawienia, Synchronizacja, i wpisz adres oraz kod. Komputer i telefon muszą być w tej samej sieci. Usługa wyłączy się sama po {minutes} minutach. Za pierwszym razem Windows może poprosić o zgodę na dostęp do sieci.
+279|Telefon połączony. Wysyłane karty: {n}…
+280|Synchronizacja zakończona. Karty odebrane z telefonu: {n}.
+281|Łączy katalog tego telefonu z katalogiem komputera, w tej samej sieci Wi-Fi. Na komputerze otwórz Ustawienia, Synchronizacja, i naciśnij „Uruchom”: pojawią się adres i kod do wpisania tutaj.
+282|Synchronizuj z komputerem
+283|Synchronizowanie…
+284|Synchronizacja zakończona. Karty odebrane: {received}; wysłane: {sent}.
+285|Synchronizacja zatrzymana: przyszło pięć błędnych kodów. Uruchom ją ponownie, aby dostać nowy kod.
+286|Synchronizacja wyłączona: czas minął.
+287|Synchronizacja na komputerze nie jest już aktywna. Uruchom ją ponownie i użyj nowego kodu.
+288|Nieprawidłowy adres. Użyj adresu pokazanego na komputerze, na przykład 192.168.1.20.
+289|Błędny kod. Sprawdź sześć cyfr pokazanych na komputerze.
+290|Nie można połączyć się z komputerem. Sprawdź, czy synchronizacja jest uruchomiona i czy oba urządzenia są w tej samej sieci Wi-Fi.
+291|Komputer odpowiedział w nieoczekiwany sposób. Sprawdź, czy obie aplikacje mają tę samą wersję.
+292|Port synchronizacji jest już zajęty: zamknij inne okna Specimen i spróbuj ponownie.
+293|Nie można uruchomić synchronizacji na tym komputerze.
+294|Wystąpił nieoczekiwany błąd.
+295|Połączenie nie powiodło się. Sprawdź sieć i spróbuj ponownie.
+296|Usługa nie odpowiedziała na czas. Spróbuj ponownie.
+297|Nie można odczytać tego obrazu.
+298|Pl@ntNet odrzucił klucz. Sprawdź go w ustawieniach.
+299|Osiągnięto dzienny limit Pl@ntNet. Spróbuj jutro.
+300|Pl@ntNet nie odpowiedział poprawnie. Spróbuj później.
+301|Gemini odrzucił klucz. Sprawdź go w ustawieniach.
+302|Model Gemini nie istnieje lub jest niedostępny. Wybierz go ponownie w ustawieniach.
+303|Osiągnięto limit Gemini. Spróbuj później.
+304|Gemini jest teraz przeciążony, także na modelach zapasowych. Spróbuj za kilka minut.
+305|Google nie pozwala na bezpłatne korzystanie z Gemini z tym kluczem w twojej lokalizacji. Potrzebny jest klucz z włączonymi płatnościami.
+306|Gemini nie odpowiedział poprawnie. Spróbuj później.
+307|Gemini dał nieczytelną odpowiedź. Spróbuj ponownie.
+308|Nie można zapisać danych na tym urządzeniu.
+309|Zapisz na później
+310|Zapisano wśród roślin do rozpoznania.
+311|Nie masz połączenia. Zapisz zdjęcia na później i rozpoznaj je, gdy wróci sieć.
+312|Do rozpoznania
+313|Zdjęcia zapisane bez nazwy. Otwórz jedno, gdy będziesz w sieci, aby je rozpoznać.
+314|Użyj mojej pozycji
+315|Usuń pozycję
+316|Szukanie pozycji…
+317|Współrzędne
+318|Otwórz na mapie
+319|Pozycja niedostępna. Sprawdź, czy lokalizacja jest włączona i dozwolona dla Specimen.
+320|Przewodnik krok po kroku
+321|Zdobądź dwa bezpłatne klucze
+322|Zajmuje to około pięciu minut i robi się to tylko raz. Potrzebujesz adresu e-mail i konta Google.
+323|Klucz 1 — Pl@ntNet
+324|Otwórz my.plantnet.org i załóż bezpłatne konto na swój adres e-mail.
+325|Potwierdź otrzymaną wiadomość i zaloguj się.
+326|Na swoim koncie otwórz sekcję kluczy API i skopiuj klucz: długi ciąg liter i cyfr.
+327|Wklej go tutaj i naciśnij Sprawdź.
+328|Klucz 2 — Gemini
+329|Otwórz Google AI Studio i zaloguj się kontem Google. Google wymaga ukończenia 18 lat.
+330|Otwórz stronę kluczy API i utwórz nowy klucz. Bezpłatny poziom nie wymaga żadnej płatności.
+331|Skopiuj klucz, wklej go tutaj i naciśnij Sprawdź.
+332|Oba klucze są zapisane. Możesz rozpoznać pierwszą roślinę.
+333|Klucze są osobiste: nie dawaj ich nikomu. Pozostają tylko na tym urządzeniu.
+334|Toksyczna dla
+335|Wszystkie rośliny
+336|Ludzie
+337|Quiz
+338|Porównaj
+339|Słowniczek
+340|Pytania z twoich własnych kart. Działa bez sieci.
+341|Quiz wymaga co najmniej 4 rozpoznanych kart.
+342|Jaka to roślina?
+343|Do jakiej rodziny należy {name}?
+344|Jak toksyczna dla ludzi jest {name} według źródła?
+345|Pytanie {n} z {total}
+346|Dobrze.
+347|Źle. Odpowiedź: {answer}
+348|Dalej
+349|Wynik: {score} z {total}
+350|Nowy quiz
+351|Otwórz kartę
+352|Wybierz dwie karty: wiersze, które się różnią, są wyróżnione.
+353|Wybierz kartę
+354|Do porównania potrzeba co najmniej 2 kart.
+355|Szukaj terminu
+356|Słowniczek jest dostępny tylko po włosku i po angielsku.
+357|Źródła i cytowanie
+358|Teksty opisowe pisze sztuczna inteligencja: sprawdź je w tych źródłach, zanim je zacytujesz.
+359|Cytowanie
+360|Kopiuj
+361|Skopiowano.
+362|Karta Specimen nr {number}
+363|Obserwacja: {when}
+364|Rozpoznanie: {method}
+365|Toksyczność: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Dostęp: {date}
+367|Podsumowanie i tabela gatunków
+368|Raport z obserwacji
+369|Gatunki
+370|Rodziny
+371|Toksyczne dla ludzi lub zwierząt
+372|Okres
+373|Eksportuj tabelę (CSV)
+374|Tabela wszystkich kart, do Excela lub innego arkusza kalkulacyjnego.
+375|Utworzono tabelę. Wiersze: {n}.
+376|Notatki terenowe
+377|Kwitnie
+378|Z owocami
+379|Szacowana wysokość
+380|Np. 1,5 m
+381|Zaobserwowane siedlisko
+382|Las
+383|Łąka
+384|Mokradło lub woda
+385|Pole uprawne
+386|Ogród lub miasto
+387|Skały lub mury
+388|Wybrzeże lub wydmy

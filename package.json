@@ -1,0 +1,59 @@
+{
+  "name": "specimen",
+  "version": "0.8.0",
+  "description": "Specimen — schedario botanico: riconosce le piante da foto e ne crea la scheda.",
+  "author": "Nobuscimmia / artianova",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "electron/main.js",
+  "scripts": {
+    "locales": "node scripts/build-locales.js",
+    "start": "electron .",
+    "serve": "node scripts/serve.js",
+    "dist:win": "electron-builder --win",
+    "android:add": "cap add android && node scripts/android-setup.js",
+    "android:sync": "cap sync android && node scripts/android-setup.js",
+    "android:open": "cap open android",
+    "android:apk": "cap sync android && node scripts/android-setup.js && cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.artianova.specimen",
+    "productName": "Specimen",
+    "files": [
+      "electron/**",
+      "www/**",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "portable": {
+      "artifactName": "Specimen-${version}-portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Specimen-${version}-setup.exe"
+    }
+  }
+}

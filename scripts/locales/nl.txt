@@ -1,0 +1,384 @@
+1|Botanisch kaartsysteem
+2|Catalogus
+3|Instellingen
+4|Terug
+5|Catalogus
+6|1 kaart
+7|{n} kaarten
+8|Zoeken op naam, familie of plaats
+9|Nieuwe plant
+10|Het kaartsysteem is leeg
+11|Fotografeer een plant: Specimen determineert hem en maakt de kaart.
+12|Geen kaart komt overeen met de zoekopdracht.
+13|Stel eerst de herkenning in
+14|Je hebt twee gratis persoonlijke sleutels nodig, één voor Pl@ntNet en één voor Gemini. Zonder sleutels kun je kaarten met de hand maken.
+15|Instellingen openen
+16|Gecontroleerd
+17|Hele plant
+18|Blad
+19|Bloem
+20|Vrucht
+21|Schors
+22|Nieuwe plant
+23|Meerdere aanzichten van dezelfde plant geven een zekerdere determinatie. Eén foto is genoeg om te beginnen; een bloem of vrucht helpt het meest.
+24|Foto toevoegen
+25|Foto verwijderen
+26|Plaats
+27|Bijv. Hortus botanicus, Leiden
+28|Datum
+29|Determineren
+30|Met de hand invoeren
+31|Voeg minstens één foto toe.
+32|Voor het determineren zijn de sleutels in de instellingen nodig. Je kunt de soort met de hand invoeren.
+33|Annuleren
+34|Bezig met determineren
+35|Pl@ntNet vergelijkt de foto's
+36|Het beeldmodel controleert het resultaat
+37|sleutel niet ingesteld
+38|mislukt
+39|Resultaat
+40|De twee systemen zijn het eens
+41|Pl@ntNet en het beeldmodel wijzen dezelfde soort aan. Controleer toch de foto's voordat je bevestigt.
+42|De twee systemen zijn het oneens
+43|Voeg meer foto's toe of kies zelf de juiste soort uit de voorstellen.
+44|Alleen Pl@ntNet
+45|De controle door het beeldmodel is niet beschikbaar: het resultaat is niet een tweede keer gecontroleerd.
+46|Alleen beeldmodel
+47|Pl@ntNet gaf geen kandidaten: het voorstel komt van één systeem en is minder betrouwbaar.
+48|Geen soort herkend
+49|Probeer scherpere foto's van dichterbij, of voer de naam met de hand in.
+50|Volgens het beeldmodel is het onderwerp mogelijk geen plant.
+51|Voorgestelde soorten
+53|Voorstel van het beeldmodel
+54|Controle door het beeldmodel
+55|Aangewezen soort
+56|Opgegeven zekerheid
+57|Waargenomen kenmerken
+58|Twijfels
+59|Resterende Pl@ntNet-determinaties vandaag: {n}
+60|Meer foto's toevoegen
+61|Bevestigen en kaart maken
+62|Kies een soort om verder te gaan.
+63|Geen van deze
+64|Wetenschappelijke naam
+65|Bijv. Quercus robur
+66|Kaart niet gevonden.
+67|Afdrukken of opslaan als pdf
+68|Verwijderen
+69|Kaart {n} verwijderen? De foto's worden gewist.
+70|Kaart verwijderd.
+71|Familie
+72|Classificatie
+73|Rijk
+74|Klasse
+75|Orde
+76|Familie
+77|Geslacht
+78|Soort
+79|Beschrijving
+80|Morfologie
+81|Groeivorm
+82|Hoogte
+83|Bladeren
+84|Bloemen
+85|Vruchten
+86|Schors
+87|Ecologie
+88|Habitat
+89|Verspreiding
+90|Bloeitijd
+91|Gebruik
+92|Giftigheid
+93|Mensen
+94|Dieren
+95|Onvoldoende gegevens
+96|Giftigheidsniveaus komen alleen uit gecontroleerde databanken, nooit van kunstmatige intelligentie. 'Onvoldoende gegevens' betekent niet dat de plant veilig is.
+97|Waarneming
+98|Datum
+99|Plaats
+100|Notities
+101|Persoonlijke notities
+102|Betrouwbaarheid
+104|Beeldmodel
+105|is het eens
+106|wees {name} aan
+107|niet uitgevoerd
+108|Gecontroleerd door de gebruiker
+109|Soort met de hand ingevoerd
+110|Overwogen alternatieven
+111|Bronnen
+112|Beschrijvende teksten gemaakt met {model}
+113|De teksten van de kaart worden geschreven…
+114|De beschrijvende teksten zijn nog niet beschikbaar in deze taal.
+115|Teksten in het Nederlands maken
+116|Teksten opnieuw maken
+117|Voor het maken van de teksten is de Gemini-sleutel in de instellingen nodig.
+118|Determinatie met hulp van software: ze vervangt niet het oordeel van een botanicus, arts, dierenarts of vergiftigingencentrum.
+119|Opgeslagen
+120|Instellingen
+121|Taal
+122|Taal van de interface en van de teksten van nieuwe kaarten.
+123|Persoonlijke sleutels
+124|Specimen is gratis en heeft geen eigen servers: de herkenning gebruikt je eigen gratis toegang tot de twee diensten. De sleutels blijven alleen op dit apparaat.
+125|Pl@ntNet-sleutel
+126|Maak een gratis account op my.plantnet.org, open het onderdeel API-sleutels en plak de sleutel hier. Het gratis abonnement staat 500 determinaties per dag toe.
+127|my.plantnet.org openen
+128|Gemini-sleutel
+129|Meld je met een Google-account aan bij Google AI Studio, maak een API-sleutel en plak die hier. Het gratis niveau heeft daglimieten.
+130|Google AI Studio openen
+131|Gemini-model
+132|Houd de voorgestelde waarde aan, of ververs de lijst en kies een ander model.
+133|Lijst verversen
+134|Testen
+135|De sleutel werkt.
+136|Voer eerst de sleutel in.
+137|Beschikbare modellen: {n}.
+138|Tonen
+139|Verbergen
+140|Privacy
+141|De foto's die je laat determineren worden naar Pl@ntNet en naar Google gestuurd. In het gratis niveau van Gemini mag Google de verstuurde gegevens gebruiken om zijn producten te verbeteren. De catalogus blijft op je apparaat.
+142|Over
+143|Specimen {version} — gratis, zonder reclame.
+144|Instellingen opgeslagen.
+145|Boom
+146|Struik
+147|Kruid
+148|Klimplant
+149|Vetplant
+150|Varen
+151|Gras
+152|Waterplant
+153|Overig
+154|Groeperen op
+155|Geen groepen
+156|Familie
+157|Planttype
+158|Plaats
+159|Collectie
+160|Familie niet opgegeven
+161|Type niet opgegeven
+162|Plaats niet opgegeven
+163|Geen collectie
+164|Sorteren op
+165|Nieuwste
+166|Oudste
+167|Gewone naam
+168|Latijnse naam
+169|Waarnemingsdatum
+170|Collecties
+171|Alle
+172|Beheren
+173|Collecties
+174|Collecties zijn je eigen categorieën: een kaart kan in meerdere collecties zitten.
+175|Nieuwe collectie
+176|Bijv. Tuinplanten
+177|Toevoegen
+178|Naam van de collectie
+179|Je hebt nog geen collectie gemaakt.
+180|Er bestaat al een collectie met deze naam.
+181|Collectie '{name}' verwijderen? De kaarten worden niet gewist.
+182|Bewerken
+183|Kaart bewerken
+184|Namen en type
+185|Als je de wetenschappelijke naam wijzigt, wordt de kaart gemarkeerd als met de hand verbeterd.
+186|Gewone naam
+187|Auteur
+188|Planttype
+189|Niet opgegeven
+190|Foto's
+191|De eerste foto is de omslagfoto van de kaart. Hoogstens 10 foto's.
+192|Deel van de plant
+193|Omslag
+194|Als omslag gebruiken
+195|Teksten in het Nederlands
+196|Wijzigingen gelden voor deze taal. Als je de teksten vanaf de kaart opnieuw maakt, worden ze overschreven.
+197|Wijzigingen opslaan
+198|ja, het was {name}
+199|Teksten met de hand bewerkt
+200|Back-up
+201|Het back-upbestand bevat kaarten, foto's en collecties, niet de sleutels. Bij het importeren op een ander apparaat blijft van elke kaart de laatst bewerkte versie.
+202|Catalogus exporteren
+203|Back-up importeren
+204|Back-up gemaakt. Kaarten: {n}.
+205|Import voltooid: {added} nieuw, {updated} bijgewerkt, {skipped} al aanwezig.
+206|Dit bestand is geen Specimen-back-up.
+207|Exporteren is op dit apparaat niet beschikbaar.
+208|Het back-upbestand kan niet worden geschreven.
+209|Niet giftig volgens de bron
+210|Zwak giftig
+211|Giftig
+212|Sterk giftig
+213|Zeer sterk giftig
+214|Giftig, sterkte onbekend
+215|Allergeen
+216|Huidirriterend
+217|Fototoxisch
+218|Kankerverwekkend
+219|Giftig voor de lever
+220|Stimulerend
+221|Oestrogeen
+222|Cytotoxisch
+223|Alleen giftig bij aantasting
+224|kat
+225|hond
+226|paard
+227|runderen
+228|varkens
+229|Heeft betrekking op: {list}
+230|Alleen wildgroeiende planten
+231|Giftige delen
+232|Gifstoffen
+233|Bron
+235|vermeld als {name}
+236|Soort staat niet in de TPPT-databank, die de giftige planten van Midden-Europa omvat. Dat hij ontbreekt, betekent niet dat de plant veilig is.
+237|Andere soorten van het geslacht {genus} staan wel vermeld: wees voorzichtig.
+238|De niveaus komen alleen uit de genoemde bron, nooit van kunstmatige intelligentie, en gelden alleen als de soort juist is gedetermineerd. Neem bij inslikken of contact contact op met een arts, dierenarts of vergiftigingencentrum.
+239|Andere effecten, zonder niveau
+240|Giftigheid voor mensen
+241|Giftigheidsgegevens: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, Zwitserland. Vrij gebruik met bronvermelding; voor commercieel gebruik is toestemming van Agroscope nodig.
+243|Exporteren naar pdf
+244|Kies wat je afdrukt en in welk formaat: het voorbeeld toont de pagina's zoals ze eruit komen.
+245|Formaat
+246|Volledige kaart, voor een ringband
+247|Volledige kaart, compact
+248|Systeemkaart, voor- en achterkant
+249|Kaarten
+250|Hele catalogus
+251|Verdelen op
+252|Omslag
+253|Index
+254|Op gewone naam
+255|Op Latijnse naam
+256|Tabbladen tussen groepen
+257|Pdf maken
+258|Afdrukken of opslaan als pdf
+259|Te exporteren kaarten: {cards}.
+260|Voorbeeld
+261|Pdf opgeslagen.
+262|Het afdrukscherm van Android opent: kies 'Opslaan als pdf' of een printer.
+263|Determinatie met hulp: ze vervangt geen deskundige.
+264|Soort staat niet in de TPPT-databank: ontbreken betekent niet dat hij veilig is.
+265|De pdf kan niet worden gemaakt.
+266|Wat giftig is
+267|(opmerking van de bron over het geslacht {genus})
+268|belangrijkste gifstof
+269|in een mengsel
+270|minder belangrijke gifstof
+271|Synchronisatie
+272|Voegt de catalogus van deze pc samen met die van de telefoon, rechtstreeks via het wifi-netwerk thuis en zonder internet. Van elke kaart blijft de laatst bewerkte versie.
+273|Synchronisatie starten
+274|Stoppen
+275|Adres van de pc
+276|Code
+277|Geen netwerk gevonden: verbind de pc met wifi.
+278|Open op de telefoon Instellingen, Synchronisatie, en voer het adres en de code in. Pc en telefoon moeten op hetzelfde netwerk zitten. De dienst schakelt zichzelf na {minutes} minuten uit. De eerste keer kan Windows vragen om netwerktoegang toe te staan.
+279|Telefoon verbonden. Kaarten worden verstuurd: {n}…
+280|Synchronisatie voltooid. Kaarten ontvangen van de telefoon: {n}.
+281|Voegt de catalogus van deze telefoon samen met die van de pc, op hetzelfde wifi-netwerk. Open op de pc Instellingen, Synchronisatie, en druk op 'Starten': daar verschijnen het adres en de code die je hier invoert.
+282|Synchroniseren met de pc
+283|Bezig met synchroniseren…
+284|Synchronisatie voltooid. Kaarten ontvangen: {received}; verstuurd: {sent}.
+285|Synchronisatie gestopt: er zijn vijf verkeerde codes binnengekomen. Start opnieuw voor een nieuwe code.
+286|Synchronisatie uitgeschakeld: de tijd is om.
+287|De synchronisatie is niet meer actief op de pc. Start haar opnieuw en gebruik de nieuwe code.
+288|Ongeldig adres. Gebruik het adres dat de pc toont, bijvoorbeeld 192.168.1.20.
+289|Verkeerde code. Controleer de zes cijfers op de pc.
+290|De pc is niet bereikbaar. Controleer of de synchronisatie gestart is en of beide apparaten op hetzelfde wifi-netwerk zitten.
+291|De pc gaf een onverwacht antwoord. Controleer of beide apps dezelfde versie hebben.
+292|De synchronisatiepoort is al in gebruik: sluit andere Specimen-vensters en probeer het opnieuw.
+293|De synchronisatie kan op deze pc niet worden gestart.
+294|Er is een onverwachte fout opgetreden.
+295|Verbinding mislukt. Controleer het netwerk en probeer het opnieuw.
+296|De dienst antwoordde niet op tijd. Probeer het opnieuw.
+297|Deze afbeelding kan niet worden gelezen.
+298|Pl@ntNet heeft de sleutel geweigerd. Controleer hem in de instellingen.
+299|Daglimiet van Pl@ntNet bereikt. Probeer het morgen opnieuw.
+300|Pl@ntNet antwoordde niet goed. Probeer het later opnieuw.
+301|Gemini heeft de sleutel geweigerd. Controleer hem in de instellingen.
+302|Het Gemini-model bestaat niet of is niet beschikbaar. Kies het opnieuw in de instellingen.
+303|Limiet van Gemini bereikt. Probeer het later opnieuw.
+304|Gemini is nu overbelast, ook op de reservemodellen. Probeer het over een paar minuten opnieuw.
+305|Google staat gratis gebruik van Gemini met deze sleutel vanaf jouw locatie niet toe. Er is een sleutel met facturering nodig.
+306|Gemini antwoordde niet goed. Probeer het later opnieuw.
+307|Gemini gaf een onleesbaar antwoord. Probeer het opnieuw.
+308|De gegevens kunnen niet op dit apparaat worden opgeslagen.
+309|Bewaren voor later
+310|Bewaard bij de planten die nog gedetermineerd moeten worden.
+311|Je bent offline. Bewaar de foto's voor later en determineer ze wanneer je weer verbinding hebt.
+312|Te determineren
+313|Foto's die zonder naam zijn bewaard. Open er een wanneer je online bent om hem te determineren.
+314|Mijn locatie gebruiken
+315|Locatie verwijderen
+316|Locatie wordt gezocht…
+317|Coördinaten
+318|Openen op de kaart
+319|Locatie niet beschikbaar. Controleer of locatie aanstaat en voor Specimen is toegestaan.
+320|Stap-voor-stapgids
+321|De twee gratis sleutels ophalen
+322|Het duurt ongeveer vijf minuten en hoeft maar één keer. Je hebt een e-mailadres en een Google-account nodig.
+323|Sleutel 1 — Pl@ntNet
+324|Open my.plantnet.org en maak een gratis account met je e-mailadres.
+325|Bevestig de e-mail die je ontvangt en meld je aan.
+326|Open in je account het onderdeel API-sleutels en kopieer je sleutel: een lange reeks letters en cijfers.
+327|Plak hem hier en druk op Testen.
+328|Sleutel 2 — Gemini
+329|Open Google AI Studio en meld je aan met een Google-account. Google eist dat je minstens 18 jaar bent.
+330|Open de pagina met API-sleutels en maak een nieuwe sleutel. Voor het gratis niveau is geen betaling nodig.
+331|Kopieer de sleutel, plak hem hier en druk op Testen.
+332|Beide sleutels zijn opgeslagen. Je kunt je eerste plant determineren.
+333|De sleutels zijn persoonlijk: geef ze aan niemand. Ze blijven alleen op dit apparaat.
+334|Giftig voor
+335|Alle planten
+336|Mensen
+337|Quiz
+338|Vergelijken
+339|Woordenlijst
+340|Vragen uit je eigen kaarten. Werkt offline.
+341|Voor de quiz zijn minstens 4 gedetermineerde kaarten nodig.
+342|Welke plant is dit?
+343|Tot welke familie behoort {name}?
+344|Hoe giftig is {name} voor mensen volgens de bron?
+345|Vraag {n} van {total}
+346|Goed.
+347|Fout. Het antwoord is: {answer}
+348|Volgende
+349|Resultaat: {score} van {total}
+350|Nieuwe quiz
+351|Kaart openen
+352|Kies twee kaarten: de rijen die verschillen zijn gemarkeerd.
+353|Kies een kaart
+354|Voor vergelijken zijn minstens 2 kaarten nodig.
+355|Zoek een term
+356|De woordenlijst is alleen beschikbaar in het Italiaans en Engels.
+357|Bronnen en citaat
+358|De beschrijvende teksten zijn geschreven door kunstmatige intelligentie: controleer ze in deze bronnen voordat je ze citeert.
+359|Citaat
+360|Kopiëren
+361|Gekopieerd.
+362|Specimen-kaart nr. {number}
+363|Waarneming: {when}
+364|Determinatie: {method}
+365|Giftigheid: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Geraadpleegd op {date}
+367|Overzicht en tabel van de soorten
+368|Waarnemingsverslag
+369|Soorten
+370|Families
+371|Giftig voor mens of dier
+372|Periode
+373|Tabel exporteren (CSV)
+374|Een tabel van alle kaarten, voor Excel of een ander rekenblad.
+375|Tabel gemaakt. Rijen: {n}.
+376|Veldnotities
+377|In bloei
+378|Met vruchten
+379|Geschatte hoogte
+380|Bijv. 1,5 m
+381|Waargenomen habitat
+382|Bos
+383|Grasland
+384|Moeras of water
+385|Akkerland
+386|Tuin of stad
+387|Rotsen of muren
+388|Kust of duinen

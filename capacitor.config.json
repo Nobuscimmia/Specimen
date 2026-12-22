@@ -1,0 +1,10 @@
+{
+  "appId": "com.artianova.specimen",
+  "appName": "Specimen",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

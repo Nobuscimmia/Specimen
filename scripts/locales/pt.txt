@@ -1,0 +1,384 @@
+1|Ficheiro botânico
+2|Catálogo
+3|Definições
+4|Voltar
+5|Catálogo
+6|1 ficha
+7|{n} fichas
+8|Procurar por nome, família ou local
+9|Nova planta
+10|O ficheiro está vazio
+11|Fotografe uma planta: o Specimen identifica-a e prepara a ficha.
+12|Nenhuma ficha corresponde à pesquisa.
+13|Configure primeiro o reconhecimento
+14|São precisas duas chaves pessoais gratuitas, uma do Pl@ntNet e outra do Gemini. Sem chaves pode criar fichas à mão.
+15|Abrir definições
+16|Verificada
+17|Planta inteira
+18|Folha
+19|Flor
+20|Fruto
+21|Casca
+22|Nova planta
+23|Várias vistas da mesma planta dão uma identificação mais segura. Uma foto chega para começar; uma flor ou um fruto é o que mais ajuda.
+24|Adicionar foto
+25|Remover foto
+26|Local
+27|Ex.: Jardim botânico, Lisboa
+28|Data
+29|Identificar
+30|Introduzir à mão
+31|Adicione pelo menos uma foto.
+32|Para identificar são precisas as chaves nas definições. Pode introduzir a espécie à mão.
+33|Cancelar
+34|A identificar
+35|O Pl@ntNet está a comparar as fotos
+36|O modelo de visão está a verificar o resultado
+37|chave não configurada
+38|falhou
+39|Resultado
+40|Os dois sistemas concordam
+41|O Pl@ntNet e o modelo de visão indicam a mesma espécie. Verifique na mesma as fotos antes de confirmar.
+42|Os dois sistemas não concordam
+43|Adicione mais fotos ou escolha a espécie correta entre as propostas.
+44|Só Pl@ntNet
+45|A verificação do modelo de visão não está disponível: o resultado não foi verificado uma segunda vez.
+46|Só modelo de visão
+47|O Pl@ntNet não devolveu candidatos: a proposta vem de um único sistema e é menos fiável.
+48|Nenhuma espécie reconhecida
+49|Tente com fotos mais nítidas e próximas, ou introduza o nome à mão.
+50|Segundo o modelo de visão, o motivo pode não ser uma planta.
+51|Espécies propostas
+53|Proposta do modelo de visão
+54|Verificação do modelo de visão
+55|Espécie indicada
+56|Confiança declarada
+57|Características observadas
+58|Dúvidas
+59|Identificações do Pl@ntNet restantes hoje: {n}
+60|Adicionar mais fotos
+61|Confirmar e criar a ficha
+62|Escolha uma espécie para continuar.
+63|Nenhuma destas
+64|Nome científico
+65|Ex.: Quercus robur
+66|Ficha não encontrada.
+67|Imprimir ou guardar como PDF
+68|Eliminar
+69|Eliminar a ficha {n}? As fotos serão apagadas.
+70|Ficha eliminada.
+71|Família
+72|Classificação
+73|Reino
+74|Classe
+75|Ordem
+76|Família
+77|Género
+78|Espécie
+79|Descrição
+80|Morfologia
+81|Porte
+82|Altura
+83|Folhas
+84|Flores
+85|Frutos
+86|Casca
+87|Ecologia
+88|Habitat
+89|Distribuição
+90|Floração
+91|Usos
+92|Toxicidade
+93|Pessoas
+94|Animais
+95|Dados insuficientes
+96|Os níveis de toxicidade vêm apenas de bases de dados verificadas, nunca da inteligência artificial. «Dados insuficientes» não significa que a planta seja segura.
+97|Observação
+98|Data
+99|Local
+100|Notas
+101|Notas pessoais
+102|Fiabilidade
+104|Modelo de visão
+105|concorda
+106|indicou {name}
+107|não executado
+108|Verificada pelo utilizador
+109|Espécie introduzida à mão
+110|Alternativas consideradas
+111|Fontes
+112|Textos descritivos gerados com {model}
+113|A escrever os textos da ficha…
+114|Os textos descritivos ainda não estão disponíveis nesta língua.
+115|Gerar os textos em português
+116|Gerar os textos de novo
+117|Para gerar os textos é precisa a chave do Gemini nas definições.
+118|Identificação assistida por software: não substitui o parecer de um botânico, de um médico, de um veterinário ou de um centro antivenenos.
+119|Guardado
+120|Definições
+121|Língua
+122|Língua da interface e dos textos das novas fichas.
+123|Chaves pessoais
+124|O Specimen é gratuito e não tem servidores próprios: o reconhecimento usa o seu acesso gratuito aos dois serviços. As chaves ficam apenas neste dispositivo.
+125|Chave do Pl@ntNet
+126|Crie uma conta gratuita em my.plantnet.org, abra a secção das chaves API e cole a chave aqui. O plano gratuito permite 500 identificações por dia.
+127|Abrir my.plantnet.org
+128|Chave do Gemini
+129|Entre no Google AI Studio com uma conta Google, crie uma chave API e cole-a aqui. O nível gratuito tem limites diários.
+130|Abrir Google AI Studio
+131|Modelo do Gemini
+132|Mantenha o valor sugerido, ou atualize a lista e escolha outro modelo.
+133|Atualizar lista
+134|Testar
+135|A chave funciona.
+136|Introduza primeiro a chave.
+137|Modelos disponíveis: {n}.
+138|Mostrar
+139|Ocultar
+140|Privacidade
+141|As fotos que identifica são enviadas ao Pl@ntNet e à Google. No nível gratuito do Gemini, a Google pode usar os dados enviados para melhorar os seus produtos. O catálogo fica no seu dispositivo.
+142|Acerca
+143|Specimen {version} — gratuito, sem publicidade.
+144|Definições guardadas.
+145|Árvore
+146|Arbusto
+147|Erva
+148|Trepadeira
+149|Suculenta
+150|Feto
+151|Gramínea
+152|Aquática
+153|Outro
+154|Agrupar por
+155|Sem grupos
+156|Família
+157|Tipo de planta
+158|Local
+159|Coleção
+160|Família não indicada
+161|Tipo não indicado
+162|Local não indicado
+163|Sem coleção
+164|Ordenar por
+165|Mais recentes
+166|Mais antigas
+167|Nome comum
+168|Nome latino
+169|Data de observação
+170|Coleções
+171|Todas
+172|Gerir
+173|Coleções
+174|As coleções são as suas próprias categorias: uma ficha pode estar em várias coleções.
+175|Nova coleção
+176|Ex.: Plantas do jardim
+177|Adicionar
+178|Nome da coleção
+179|Ainda não criou nenhuma coleção.
+180|Já existe uma coleção com este nome.
+181|Eliminar a coleção «{name}»? As fichas não são apagadas.
+182|Editar
+183|Editar a ficha
+184|Nomes e tipo
+185|Se alterar o nome científico, a ficha fica marcada como corrigida à mão.
+186|Nome comum
+187|Autor
+188|Tipo de planta
+189|Não indicado
+190|Fotos
+191|A primeira foto é a capa da ficha. 10 fotos no máximo.
+192|Parte da planta
+193|Capa
+194|Usar como capa
+195|Textos em português
+196|As alterações valem para esta língua. Gerar os textos de novo a partir da ficha substitui-os.
+197|Guardar alterações
+198|sim, era {name}
+199|Textos editados à mão
+200|Cópia de segurança
+201|O ficheiro de cópia contém fichas, fotos e coleções, não as chaves. Ao importá-lo noutro dispositivo, de cada ficha fica a versão editada mais recentemente.
+202|Exportar o catálogo
+203|Importar uma cópia
+204|Cópia criada. Fichas: {n}.
+205|Importação concluída: {added} novas, {updated} atualizadas, {skipped} já presentes.
+206|Este ficheiro não é uma cópia de segurança do Specimen.
+207|A exportação não está disponível neste dispositivo.
+208|Não é possível escrever o ficheiro de cópia.
+209|Não tóxica segundo a fonte
+210|Fracamente tóxica
+211|Tóxica
+212|Fortemente tóxica
+213|Muito fortemente tóxica
+214|Tóxica, intensidade desconhecida
+215|Alergénica
+216|Irritante para a pele
+217|Fototóxica
+218|Cancerígena
+219|Tóxica para o fígado
+220|Estimulante
+221|Estrogénica
+222|Citotóxica
+223|Tóxica apenas se infestada
+224|gato
+225|cão
+226|cavalo
+227|bovinos
+228|porcos
+229|Refere-se a: {list}
+230|Apenas plantas silvestres
+231|Partes tóxicas
+232|Toxinas
+233|Fonte
+235|registada como {name}
+236|Espécie ausente da base de dados TPPT, que cobre as plantas tóxicas da Europa Central. A ausência da lista não significa que a planta seja segura.
+237|Outras espécies do género {genus} estão na lista: tenha cuidado.
+238|Os níveis vêm apenas da fonte indicada, nunca da inteligência artificial, e só valem se a espécie estiver bem identificada. Em caso de ingestão ou contacto, contacte um médico, um veterinário ou um centro antivenenos.
+239|Outros efeitos, sem nível
+240|Toxicidade para as pessoas
+241|Dados de toxicidade: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, Suíça. Uso livre com indicação da fonte; o uso comercial exige autorização da Agroscope.
+243|Exportar para PDF
+244|Escolha o que imprimir e em que formato: a pré-visualização mostra as páginas tal como vão sair.
+245|Formato
+246|Ficha completa, para dossiê de argolas
+247|Ficha completa, compacta
+248|Ficha de ficheiro, frente e verso
+249|Fichas
+250|Todo o catálogo
+251|Dividir por
+252|Capa
+253|Índice
+254|Por nome comum
+255|Por nome latino
+256|Separadores entre grupos
+257|Criar o PDF
+258|Imprimir ou guardar como PDF
+259|Fichas a exportar: {cards}.
+260|Pré-visualização
+261|PDF guardado.
+262|Abre-se o ecrã de impressão do Android: escolha «Guardar como PDF» ou uma impressora.
+263|Identificação assistida: não substitui um especialista.
+264|Espécie ausente da base TPPT: a ausência não significa que seja segura.
+265|Não é possível criar o PDF.
+266|O que é tóxico
+267|(nota da fonte sobre o género {genus})
+268|toxina principal
+269|em mistura
+270|toxina secundária
+271|Sincronização
+272|Junta o catálogo deste PC com o do telemóvel, diretamente pela rede Wi-Fi de casa e sem passar pela internet. De cada ficha fica a versão editada mais recentemente.
+273|Iniciar a sincronização
+274|Parar
+275|Endereço do PC
+276|Código
+277|Nenhuma rede encontrada: ligue o PC ao Wi-Fi.
+278|No telemóvel abra Definições, Sincronização, e introduza o endereço e o código. O PC e o telemóvel têm de estar na mesma rede. O serviço desliga-se sozinho ao fim de {minutes} minutos. Na primeira vez, o Windows pode pedir para permitir o acesso à rede.
+279|Telemóvel ligado. Fichas a enviar: {n}…
+280|Sincronização concluída. Fichas recebidas do telemóvel: {n}.
+281|Junta o catálogo deste telemóvel com o do PC, na mesma rede Wi-Fi. No PC abra Definições, Sincronização, e prima «Iniciar»: aparecem o endereço e o código a introduzir aqui.
+282|Sincronizar com o PC
+283|A sincronizar…
+284|Sincronização concluída. Fichas recebidas: {received}; enviadas: {sent}.
+285|Sincronização parada: chegaram cinco códigos errados. Inicie-a de novo para obter um código novo.
+286|Sincronização desligada: o tempo acabou.
+287|A sincronização já não está ativa no PC. Inicie-a de novo e use o código novo.
+288|Endereço inválido. Use o que o PC mostra, por exemplo 192.168.1.20.
+289|Código errado. Verifique os seis algarismos mostrados no PC.
+290|Não é possível chegar ao PC. Verifique se a sincronização está iniciada e se os dois dispositivos estão na mesma rede Wi-Fi.
+291|O PC respondeu de forma inesperada. Verifique se as duas aplicações têm a mesma versão.
+292|A porta de sincronização já está em uso: feche as outras janelas do Specimen e tente de novo.
+293|Não é possível iniciar a sincronização neste PC.
+294|Ocorreu um erro inesperado.
+295|A ligação falhou. Verifique a rede e tente de novo.
+296|O serviço não respondeu a tempo. Tente de novo.
+297|Não é possível ler esta imagem.
+298|O Pl@ntNet rejeitou a chave. Verifique-a nas definições.
+299|Limite diário do Pl@ntNet atingido. Tente de novo amanhã.
+300|O Pl@ntNet não respondeu corretamente. Tente de novo mais tarde.
+301|O Gemini rejeitou a chave. Verifique-a nas definições.
+302|O modelo do Gemini não existe ou não está disponível. Escolha-o de novo nas definições.
+303|Limite do Gemini atingido. Tente de novo mais tarde.
+304|O Gemini está sobrecarregado neste momento, também nos modelos de reserva. Tente de novo daqui a uns minutos.
+305|A Google não permite o uso gratuito do Gemini com esta chave a partir da sua localização. É precisa uma chave com faturação ativada.
+306|O Gemini não respondeu corretamente. Tente de novo mais tarde.
+307|O Gemini deu uma resposta ilegível. Tente de novo.
+308|Não é possível guardar os dados neste dispositivo.
+309|Guardar para depois
+310|Guardada entre as plantas por identificar.
+311|Está sem ligação. Guarde as fotos para depois e identifique-as quando voltar a ter rede.
+312|Por identificar
+313|Fotos guardadas sem nome. Abra uma quando tiver ligação para a identificar.
+314|Usar a minha posição
+315|Remover a posição
+316|A procurar a posição…
+317|Coordenadas
+318|Abrir no mapa
+319|Posição indisponível. Verifique se a localização está ligada e permitida para o Specimen.
+320|Guia passo a passo
+321|Obter as duas chaves gratuitas
+322|Demora cerca de cinco minutos e faz-se uma única vez. Precisa de um endereço de email e de uma conta Google.
+323|Chave 1 — Pl@ntNet
+324|Abra my.plantnet.org e crie uma conta gratuita com o seu endereço de email.
+325|Confirme o email que recebe e entre.
+326|Na sua conta, abra a secção das chaves API e copie a sua chave: uma longa série de letras e algarismos.
+327|Cole-a aqui e prima Testar.
+328|Chave 2 — Gemini
+329|Abra o Google AI Studio e entre com uma conta Google. A Google exige pelo menos 18 anos.
+330|Abra a página das chaves API e crie uma chave nova. O nível gratuito não exige qualquer pagamento.
+331|Copie a chave, cole-a aqui e prima Testar.
+332|As duas chaves estão guardadas. Já pode identificar a sua primeira planta.
+333|As chaves são pessoais: não as dê a ninguém. Ficam apenas neste dispositivo.
+334|Tóxica para
+335|Todas as plantas
+336|Pessoas
+337|Questionário
+338|Comparar
+339|Glossário
+340|Perguntas tiradas das suas próprias fichas. Funciona sem ligação.
+341|O questionário precisa de pelo menos 4 fichas identificadas.
+342|Que planta é esta?
+343|A que família pertence {name}?
+344|Qual é a toxicidade de {name} para as pessoas, segundo a fonte?
+345|Pergunta {n} de {total}
+346|Certo.
+347|Errado. A resposta é: {answer}
+348|Seguinte
+349|Resultado: {score} de {total}
+350|Novo questionário
+351|Abrir a ficha
+352|Escolha duas fichas: as linhas diferentes ficam destacadas.
+353|Escolher uma ficha
+354|Para comparar são precisas pelo menos 2 fichas.
+355|Procurar um termo
+356|O glossário só está disponível em italiano e em inglês.
+357|Fontes e citação
+358|Os textos descritivos são escritos pela inteligência artificial: verifique-os nestas fontes antes de os citar.
+359|Citação
+360|Copiar
+361|Copiada.
+362|Ficha Specimen n.º {number}
+363|Observação: {when}
+364|Identificação: {method}
+365|Toxicidade: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Consultado em {date}
+367|Resumo e tabela das espécies
+368|Relatório de observações
+369|Espécies
+370|Famílias
+371|Tóxicas para pessoas ou animais
+372|Período
+373|Exportar tabela (CSV)
+374|Uma tabela de todas as fichas, para o Excel ou outra folha de cálculo.
+375|Tabela criada. Linhas: {n}.
+376|Notas de campo
+377|Em flor
+378|Com frutos
+379|Altura estimada
+380|Ex.: 1,5 m
+381|Ambiente observado
+382|Bosque
+383|Prado
+384|Zona húmida ou água
+385|Terreno cultivado
+386|Jardim ou cidade
+387|Rochas ou muros
+388|Costa ou dunas

@@ -1,0 +1,384 @@
+1|Botanik kart arşivi
+2|Katalog
+3|Ayarlar
+4|Geri
+5|Katalog
+6|1 kart
+7|{n} kart
+8|Ada, familyaya veya yere göre ara
+9|Yeni bitki
+10|Kart arşivi boş
+11|Bir bitkinin fotoğrafını çekin: Specimen onu tanımlar ve kartını hazırlar.
+12|Aramayla eşleşen kart yok.
+13|Önce tanımayı ayarlayın
+14|İki ücretsiz kişisel anahtar gerekir: biri Pl@ntNet, biri Gemini için. Anahtar olmadan kartları elle oluşturabilirsiniz.
+15|Ayarları aç
+16|Doğrulandı
+17|Bitkinin tamamı
+18|Yaprak
+19|Çiçek
+20|Meyve
+21|Kabuk
+22|Yeni bitki
+23|Aynı bitkinin birkaç görünümü daha güvenli bir tanımlama sağlar. Başlamak için bir fotoğraf yeter; en çok çiçek veya meyve yardımcı olur.
+24|Fotoğraf ekle
+25|Fotoğrafı kaldır
+26|Yer
+27|Örn. Botanik bahçesi, İstanbul
+28|Tarih
+29|Tanımla
+30|Elle gir
+31|En az bir fotoğraf ekleyin.
+32|Tanımlama için ayarlardaki anahtarlar gerekir. Türü elle girebilirsiniz.
+33|İptal
+34|Tanımlanıyor
+35|Pl@ntNet fotoğrafları karşılaştırıyor
+36|Görüntü modeli sonucu denetliyor
+37|anahtar ayarlanmamış
+38|başarısız
+39|Sonuç
+40|İki sistem aynı görüşte
+41|Pl@ntNet ve görüntü modeli aynı türü gösteriyor. Yine de onaylamadan önce fotoğrafları kontrol edin.
+42|İki sistem farklı görüşte
+43|Daha fazla fotoğraf ekleyin veya öneriler arasından doğru türü kendiniz seçin.
+44|Yalnızca Pl@ntNet
+45|Görüntü modeli denetimi kullanılamıyor: sonuç ikinci kez doğrulanmadı.
+46|Yalnızca görüntü modeli
+47|Pl@ntNet aday döndürmedi: öneri tek bir sistemden geliyor ve daha az güvenilir.
+48|Tür tanınmadı
+49|Daha net ve yakın fotoğraflarla deneyin veya adı elle girin.
+50|Görüntü modeline göre konu bir bitki olmayabilir.
+51|Önerilen türler
+53|Görüntü modelinin önerisi
+54|Görüntü modeli denetimi
+55|Gösterilen tür
+56|Bildirilen güven
+57|Gözlenen özellikler
+58|Şüpheler
+59|Bugün kalan Pl@ntNet tanımlaması: {n}
+60|Daha fazla fotoğraf ekle
+61|Onayla ve kartı oluştur
+62|Devam etmek için bir tür seçin.
+63|Bunların hiçbiri
+64|Bilimsel ad
+65|Örn. Quercus robur
+66|Kart bulunamadı.
+67|Yazdır veya PDF olarak kaydet
+68|Sil
+69|{n} numaralı kart silinsin mi? Fotoğrafları da silinecek.
+70|Kart silindi.
+71|Familya
+72|Sınıflandırma
+73|Âlem
+74|Sınıf
+75|Takım
+76|Familya
+77|Cins
+78|Tür
+79|Tanım
+80|Morfoloji
+81|Genel görünüş
+82|Boy
+83|Yapraklar
+84|Çiçekler
+85|Meyveler
+86|Kabuk
+87|Ekoloji
+88|Yaşam alanı
+89|Yayılış
+90|Çiçeklenme
+91|Kullanımlar
+92|Zehirlilik
+93|İnsanlar
+94|Hayvanlar
+95|Yetersiz veri
+96|Zehirlilik düzeyleri yalnızca doğrulanmış veri tabanlarından gelir, asla yapay zekâdan değil. «Yetersiz veri» bitkinin güvenli olduğu anlamına gelmez.
+97|Gözlem
+98|Tarih
+99|Yer
+100|Notlar
+101|Kişisel notlar
+102|Güvenilirlik
+104|Görüntü modeli
+105|aynı görüşte
+106|{name} dedi
+107|çalıştırılmadı
+108|Kullanıcı tarafından doğrulandı
+109|Tür elle girildi
+110|Değerlendirilen seçenekler
+111|Kaynaklar
+112|Tanımlayıcı metinler {model} ile üretildi
+113|Kart metinleri yazılıyor…
+114|Tanımlayıcı metinler bu dilde henüz yok.
+115|Metinleri Türkçe üret
+116|Metinleri yeniden üret
+117|Metin üretmek için ayarlarda Gemini anahtarı gerekir.
+118|Yazılım destekli tanımlama: bir botanikçinin, hekimin, veterinerin veya zehir danışma merkezinin görüşünün yerini tutmaz.
+119|Kaydedildi
+120|Ayarlar
+121|Dil
+122|Arayüzün ve yeni kart metinlerinin dili.
+123|Kişisel anahtarlar
+124|Specimen ücretsizdir ve kendi sunucusu yoktur: tanıma, iki hizmete olan kendi ücretsiz erişiminizi kullanır. Anahtarlar yalnızca bu cihazda kalır.
+125|Pl@ntNet anahtarı
+126|my.plantnet.org üzerinde ücretsiz hesap açın, API anahtarları bölümünü açın ve anahtarı buraya yapıştırın. Ücretsiz plan günde 500 tanımlamaya izin verir.
+127|my.plantnet.org sitesini aç
+128|Gemini anahtarı
+129|Google hesabınızla Google AI Studio'ya girin, bir API anahtarı oluşturun ve buraya yapıştırın. Ücretsiz katmanın günlük sınırları vardır.
+130|Google AI Studio'yu aç
+131|Gemini modeli
+132|Önerilen değeri bırakın veya listeyi yenileyip başka bir model seçin.
+133|Listeyi yenile
+134|Dene
+135|Anahtar çalışıyor.
+136|Önce anahtarı girin.
+137|Kullanılabilir model sayısı: {n}.
+138|Göster
+139|Gizle
+140|Gizlilik
+141|Tanımlattığınız fotoğraflar Pl@ntNet'e ve Google'a gönderilir. Gemini'nin ücretsiz katmanında Google, gönderilen verileri ürünlerini geliştirmek için kullanabilir. Katalog cihazınızda kalır.
+142|Hakkında
+143|Specimen {version} — ücretsiz, reklamsız.
+144|Ayarlar kaydedildi.
+145|Ağaç
+146|Çalı
+147|Otsu bitki
+148|Tırmanıcı
+149|Sukulent
+150|Eğrelti
+151|Buğdaygil
+152|Su bitkisi
+153|Diğer
+154|Grupla
+155|Grup yok
+156|Familya
+157|Bitki türü
+158|Yer
+159|Koleksiyon
+160|Familya belirtilmemiş
+161|Tür belirtilmemiş
+162|Yer belirtilmemiş
+163|Koleksiyon yok
+164|Sırala
+165|En yeni
+166|En eski
+167|Yaygın ad
+168|Latince ad
+169|Gözlem tarihi
+170|Koleksiyonlar
+171|Tümü
+172|Yönet
+173|Koleksiyonlar
+174|Koleksiyonlar sizin kendi kategorilerinizdir: bir kart birden çok koleksiyonda olabilir.
+175|Yeni koleksiyon
+176|Örn. Bahçe bitkileri
+177|Ekle
+178|Koleksiyon adı
+179|Henüz koleksiyon oluşturmadınız.
+180|Bu adda bir koleksiyon zaten var.
+181|«{name}» koleksiyonu silinsin mi? Kartlar silinmez.
+182|Düzenle
+183|Kartı düzenle
+184|Adlar ve tür
+185|Bilimsel adı değiştirirseniz kart elle düzeltilmiş olarak işaretlenir.
+186|Yaygın ad
+187|Yazar
+188|Bitki türü
+189|Belirtilmemiş
+190|Fotoğraflar
+191|İlk fotoğraf kartın kapağıdır. En çok 10 fotoğraf.
+192|Bitkinin bölümü
+193|Kapak
+194|Kapak yap
+195|Türkçe metinler
+196|Değişiklikler bu dil için geçerlidir. Metinleri karttan yeniden üretmek bunların üzerine yazar.
+197|Değişiklikleri kaydet
+198|evet, {name} idi
+199|Metinler elle düzenlendi
+200|Yedek
+201|Yedek dosyası kartları, fotoğrafları ve koleksiyonları içerir; anahtarları içermez. Başka bir cihazda içe aktarıldığında her kartın en son düzenlenen sürümü kalır.
+202|Kataloğu dışa aktar
+203|Yedek içe aktar
+204|Yedek oluşturuldu. Kart sayısı: {n}.
+205|İçe aktarma tamamlandı: {added} yeni, {updated} güncellendi, {skipped} zaten vardı.
+206|Bu dosya bir Specimen yedeği değil.
+207|Dışa aktarma bu cihazda kullanılamıyor.
+208|Yedek dosyası yazılamıyor.
+209|Kaynağa göre zehirsiz
+210|Zayıf derecede zehirli
+211|Zehirli
+212|Güçlü derecede zehirli
+213|Çok güçlü derecede zehirli
+214|Zehirli, şiddeti bilinmiyor
+215|Alerjen
+216|Cildi tahriş eder
+217|Fototoksik
+218|Kanserojen
+219|Karaciğere zararlı
+220|Uyarıcı
+221|Östrojenik
+222|Sitotoksik
+223|Yalnızca istilaya uğradığında zehirli
+224|kedi
+225|köpek
+226|at
+227|sığır
+228|domuz
+229|Şunlar için geçerli: {list}
+230|Yalnızca yabani bitkiler
+231|Zehirli bölümler
+232|Toksinler
+233|Kaynak
+235|{name} olarak kayıtlı
+236|Tür, Orta Avrupa'nın zehirli bitkilerini kapsayan TPPT veri tabanında yok. Listede olmaması bitkinin güvenli olduğu anlamına gelmez.
+237|{genus} cinsinin başka türleri listede var: dikkatli olun.
+238|Düzeyler yalnızca belirtilen kaynaktan gelir, asla yapay zekâdan değil, ve yalnızca tür doğru tanımlanmışsa geçerlidir. Yutma veya temas durumunda bir hekime, veterinere veya zehir danışma merkezine başvurun.
+239|Diğer etkiler, düzey yok
+240|İnsanlar için zehirlilik
+241|Zehirlilik verileri: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, İsviçre. Kaynak gösterilerek serbestçe kullanılabilir; ticari kullanım Agroscope'un iznini gerektirir.
+243|PDF olarak dışa aktar
+244|Neyin hangi biçimde yazdırılacağını seçin: önizleme sayfaları çıkacakları gibi gösterir.
+245|Biçim
+246|Tam kart, halkalı klasör için
+247|Tam kart, küçük boy
+248|Fiş kartı, ön ve arka
+249|Kartlar
+250|Tüm katalog
+251|Şuna göre böl
+252|Kapak
+253|Dizin
+254|Yaygın ada göre
+255|Latince ada göre
+256|Gruplar arasında ayraçlar
+257|PDF oluştur
+258|Yazdır veya PDF olarak kaydet
+259|Dışa aktarılacak kart sayısı: {cards}.
+260|Önizleme
+261|PDF kaydedildi.
+262|Android yazdırma ekranı açılır: «PDF olarak kaydet» seçeneğini veya bir yazıcıyı seçin.
+263|Destekli tanımlama: bir uzmanın yerini tutmaz.
+264|Tür TPPT veri tabanında yok: olmaması güvenli olduğu anlamına gelmez.
+265|PDF oluşturulamıyor.
+266|Zehirli olan nedir
+267|({genus} cinsi hakkında kaynağın notu)
+268|ana toksin
+269|karışım içinde
+270|ikincil toksin
+271|Eşitleme
+272|Bu bilgisayarın kataloğunu telefonunkiyle, doğrudan evdeki Wi-Fi ağı üzerinden ve internete çıkmadan birleştirir. Her kartın en son düzenlenen sürümü kalır.
+273|Eşitlemeyi başlat
+274|Durdur
+275|Bilgisayarın adresi
+276|Kod
+277|Ağ bulunamadı: bilgisayarı Wi-Fi'ye bağlayın.
+278|Telefonda Ayarlar, Eşitleme bölümünü açın ve adresi ve kodu girin. Bilgisayar ve telefon aynı ağda olmalıdır. Hizmet {minutes} dakika sonra kendiliğinden kapanır. İlk seferde Windows ağ erişimine izin vermenizi isteyebilir.
+279|Telefon bağlandı. Gönderilen kart sayısı: {n}…
+280|Eşitleme tamamlandı. Telefondan alınan kart sayısı: {n}.
+281|Bu telefonun kataloğunu bilgisayarınkiyle, aynı Wi-Fi ağında birleştirir. Bilgisayarda Ayarlar, Eşitleme bölümünü açın ve «Başlat»a basın: buraya girilecek adres ve kod görünür.
+282|Bilgisayarla eşitle
+283|Eşitleniyor…
+284|Eşitleme tamamlandı. Alınan kart: {received}; gönderilen: {sent}.
+285|Eşitleme durduruldu: beş yanlış kod geldi. Yeni bir kod almak için yeniden başlatın.
+286|Eşitleme kapandı: süre doldu.
+287|Bilgisayarda eşitleme artık etkin değil. Yeniden başlatın ve yeni kodu kullanın.
+288|Geçersiz adres. Bilgisayarda gösterileni kullanın, örneğin 192.168.1.20.
+289|Yanlış kod. Bilgisayarda gösterilen altı rakamı kontrol edin.
+290|Bilgisayara ulaşılamıyor. Eşitlemenin başlatıldığını ve iki cihazın aynı Wi-Fi ağında olduğunu kontrol edin.
+291|Bilgisayar beklenmedik bir yanıt verdi. İki uygulamanın aynı sürümde olduğunu kontrol edin.
+292|Eşitleme bağlantı noktası zaten kullanımda: diğer Specimen pencerelerini kapatıp yeniden deneyin.
+293|Bu bilgisayarda eşitleme başlatılamıyor.
+294|Beklenmeyen bir hata oluştu.
+295|Bağlantı kurulamadı. Ağı kontrol edip yeniden deneyin.
+296|Hizmet zamanında yanıt vermedi. Yeniden deneyin.
+297|Bu görüntü okunamıyor.
+298|Pl@ntNet anahtarı reddetti. Ayarlardan kontrol edin.
+299|Pl@ntNet günlük sınırına ulaşıldı. Yarın yeniden deneyin.
+300|Pl@ntNet düzgün yanıt vermedi. Daha sonra yeniden deneyin.
+301|Gemini anahtarı reddetti. Ayarlardan kontrol edin.
+302|Gemini modeli yok veya kullanılamıyor. Ayarlardan yeniden seçin.
+303|Gemini sınırına ulaşıldı. Daha sonra yeniden deneyin.
+304|Gemini şu anda aşırı yüklü, yedek modeller de öyle. Birkaç dakika sonra yeniden deneyin.
+305|Google, bulunduğunuz yerden bu anahtarla Gemini'nin ücretsiz kullanımına izin vermiyor. Faturalandırması açık bir anahtar gerekir.
+306|Gemini düzgün yanıt vermedi. Daha sonra yeniden deneyin.
+307|Gemini okunamayan bir yanıt verdi. Yeniden deneyin.
+308|Veriler bu cihaza kaydedilemiyor.
+309|Sonrası için kaydet
+310|Tanımlanacak bitkiler arasına kaydedildi.
+311|Çevrimdışısınız. Fotoğrafları sonrası için kaydedin ve bağlantı gelince tanımlayın.
+312|Tanımlanacak
+313|Adsız kaydedilmiş fotoğraflar. Çevrimiçi olduğunuzda birini açıp tanımlayın.
+314|Konumumu kullan
+315|Konumu kaldır
+316|Konum aranıyor…
+317|Koordinatlar
+318|Haritada aç
+319|Konum kullanılamıyor. Konumun açık ve Specimen için izinli olduğunu kontrol edin.
+320|Adım adım kılavuz
+321|İki ücretsiz anahtarı alın
+322|Yaklaşık beş dakika sürer ve yalnızca bir kez yapılır. Bir e-posta adresi ve bir Google hesabı gerekir.
+323|Anahtar 1 — Pl@ntNet
+324|my.plantnet.org sitesini açın ve e-posta adresinizle ücretsiz bir hesap oluşturun.
+325|Gelen e-postayı onaylayın ve giriş yapın.
+326|Hesabınızda API anahtarları bölümünü açın ve anahtarınızı kopyalayın: harf ve rakamlardan oluşan uzun bir dizi.
+327|Buraya yapıştırın ve Dene'ye basın.
+328|Anahtar 2 — Gemini
+329|Google AI Studio'yu açın ve bir Google hesabıyla giriş yapın. Google en az 18 yaşında olmanızı ister.
+330|API anahtarları sayfasını açın ve yeni bir anahtar oluşturun. Ücretsiz katman için ödeme gerekmez.
+331|Anahtarı kopyalayın, buraya yapıştırın ve Dene'ye basın.
+332|İki anahtar da kaydedildi. İlk bitkinizi tanımlayabilirsiniz.
+333|Anahtarlar kişiseldir: kimseye vermeyin. Yalnızca bu cihazda kalırlar.
+334|Şunun için zehirli
+335|Tüm bitkiler
+336|İnsanlar
+337|Sınav
+338|Karşılaştır
+339|Sözlük
+340|Sorular kendi kartlarınızdan gelir. Çevrimdışı çalışır.
+341|Sınav için en az 4 tanımlanmış kart gerekir.
+342|Bu hangi bitki?
+343|{name} hangi familyaya aittir?
+344|Kaynağa göre {name} insanlar için ne kadar zehirli?
+345|Soru {n} / {total}
+346|Doğru.
+347|Yanlış. Doğru yanıt: {answer}
+348|İleri
+349|Sonuç: {score} / {total}
+350|Yeni sınav
+351|Kartı aç
+352|İki kart seçin: farklı olan satırlar vurgulanır.
+353|Bir kart seçin
+354|Karşılaştırma için en az 2 kart gerekir.
+355|Terim ara
+356|Sözlük yalnızca İtalyanca ve İngilizce olarak mevcuttur.
+357|Kaynaklar ve atıf
+358|Tanımlayıcı metinleri yapay zekâ yazar: alıntılamadan önce bu kaynaklardan kontrol edin.
+359|Atıf
+360|Kopyala
+361|Kopyalandı.
+362|Specimen kartı no. {number}
+363|Gözlem: {when}
+364|Tanımlama: {method}
+365|Zehirlilik: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Erişim tarihi: {date}
+367|Türlerin özeti ve tablosu
+368|Gözlem raporu
+369|Türler
+370|Familyalar
+371|İnsanlar veya hayvanlar için zehirli
+372|Dönem
+373|Tabloyu dışa aktar (CSV)
+374|Excel veya başka bir hesap tablosu için tüm kartların tablosu.
+375|Tablo oluşturuldu. Satır sayısı: {n}.
+376|Arazi notları
+377|Çiçekli
+378|Meyveli
+379|Tahmini boy
+380|Örn. 1,5 m
+381|Gözlenen yaşam alanı
+382|Orman
+383|Çayır
+384|Sulak alan veya su
+385|Tarım arazisi
+386|Bahçe veya şehir
+387|Kayalar veya duvarlar
+388|Kıyı veya kumullar

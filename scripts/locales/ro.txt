@@ -1,0 +1,384 @@
+1|Fișier botanic
+2|Catalog
+3|Setări
+4|Înapoi
+5|Catalog
+6|1 fișă
+7|Fișe: {n}
+8|Caută după nume, familie sau loc
+9|Plantă nouă
+10|Fișierul este gol
+11|Fotografiază o plantă: Specimen o identifică și îi pregătește fișa.
+12|Nicio fișă nu corespunde căutării.
+13|Configurează mai întâi recunoașterea
+14|Ai nevoie de două chei personale gratuite, una pentru Pl@ntNet și una pentru Gemini. Fără chei poți crea fișe manual.
+15|Deschide setările
+16|Verificată
+17|Planta întreagă
+18|Frunză
+19|Floare
+20|Fruct
+21|Scoarță
+22|Plantă nouă
+23|Mai multe imagini ale aceleiași plante dau o identificare mai sigură. O fotografie ajunge pentru început; floarea sau fructul ajută cel mai mult.
+24|Adaugă fotografie
+25|Elimină fotografia
+26|Loc
+27|De ex. Grădina botanică, Cluj
+28|Dată
+29|Identifică
+30|Introdu manual
+31|Adaugă cel puțin o fotografie.
+32|Pentru identificare sunt necesare cheile din setări. Poți introduce specia manual.
+33|Anulează
+34|Identificare în curs
+35|Pl@ntNet compară fotografiile
+36|Modelul vizual verifică rezultatul
+37|cheie neconfigurată
+38|eșuat
+39|Rezultat
+40|Cele două sisteme sunt de acord
+41|Pl@ntNet și modelul vizual indică aceeași specie. Verifică totuși fotografiile înainte de a confirma.
+42|Cele două sisteme nu sunt de acord
+43|Adaugă mai multe fotografii sau alege tu specia corectă dintre propuneri.
+44|Doar Pl@ntNet
+45|Verificarea modelului vizual nu este disponibilă: rezultatul nu a fost verificat a doua oară.
+46|Doar modelul vizual
+47|Pl@ntNet nu a returnat candidați: propunerea vine de la un singur sistem și este mai puțin sigură.
+48|Nicio specie recunoscută
+49|Încearcă fotografii mai clare și mai apropiate sau introdu numele manual.
+50|Potrivit modelului vizual, subiectul s-ar putea să nu fie o plantă.
+51|Specii propuse
+53|Propunerea modelului vizual
+54|Verificarea modelului vizual
+55|Specia indicată
+56|Încredere declarată
+57|Caractere observate
+58|Îndoieli
+59|Identificări Pl@ntNet rămase astăzi: {n}
+60|Adaugă mai multe fotografii
+61|Confirmă și creează fișa
+62|Alege o specie pentru a continua.
+63|Niciuna dintre acestea
+64|Nume științific
+65|De ex. Quercus robur
+66|Fișa nu a fost găsită.
+67|Tipărește sau salvează ca PDF
+68|Șterge
+69|Ștergi fișa {n}? Fotografiile ei vor fi șterse.
+70|Fișă ștearsă.
+71|Familie
+72|Clasificare
+73|Regn
+74|Clasă
+75|Ordin
+76|Familie
+77|Gen
+78|Specie
+79|Descriere
+80|Morfologie
+81|Port
+82|Înălțime
+83|Frunze
+84|Flori
+85|Fructe
+86|Scoarță
+87|Ecologie
+88|Habitat
+89|Răspândire
+90|Înflorire
+91|Utilizări
+92|Toxicitate
+93|Oameni
+94|Animale
+95|Date insuficiente
+96|Nivelurile de toxicitate provin doar din baze de date verificate, niciodată de la inteligența artificială. „Date insuficiente” nu înseamnă că planta este sigură.
+97|Observație
+98|Dată
+99|Loc
+100|Note
+101|Note personale
+102|Fiabilitate
+104|Model vizual
+105|de acord
+106|a indicat {name}
+107|nerulat
+108|Verificată de utilizator
+109|Specie introdusă manual
+110|Alternative luate în considerare
+111|Surse
+112|Texte descriptive generate cu {model}
+113|Se scriu textele fișei…
+114|Textele descriptive nu sunt încă disponibile în această limbă.
+115|Generează textele în română
+116|Generează din nou textele
+117|Pentru generarea textelor este necesară cheia Gemini din setări.
+118|Identificare asistată de software: nu înlocuiește părerea unui botanist, a unui medic, a unui veterinar sau a unui centru de toxicologie.
+119|Salvat
+120|Setări
+121|Limbă
+122|Limba interfeței și a textelor din fișele noi.
+123|Chei personale
+124|Specimen este gratuit și nu are servere proprii: recunoașterea folosește accesul tău gratuit la cele două servicii. Cheile rămân doar pe acest dispozitiv.
+125|Cheie Pl@ntNet
+126|Creează un cont gratuit pe my.plantnet.org, deschide secțiunea de chei API și lipește cheia aici. Planul gratuit permite 500 de identificări pe zi.
+127|Deschide my.plantnet.org
+128|Cheie Gemini
+129|Intră în Google AI Studio cu un cont Google, creează o cheie API și lipește-o aici. Nivelul gratuit are limite zilnice.
+130|Deschide Google AI Studio
+131|Model Gemini
+132|Păstrează valoarea sugerată sau actualizează lista și alege alt model.
+133|Actualizează lista
+134|Testează
+135|Cheia funcționează.
+136|Introdu mai întâi cheia.
+137|Modele disponibile: {n}.
+138|Arată
+139|Ascunde
+140|Confidențialitate
+141|Fotografiile pe care le identifici sunt trimise către Pl@ntNet și Google. La nivelul gratuit Gemini, Google poate folosi datele trimise pentru a-și îmbunătăți produsele. Catalogul rămâne pe dispozitivul tău.
+142|Despre
+143|Specimen {version} — gratuit, fără reclame.
+144|Setări salvate.
+145|Arbore
+146|Arbust
+147|Plantă erbacee
+148|Cățărătoare
+149|Suculentă
+150|Ferigă
+151|Graminee
+152|Acvatică
+153|Altele
+154|Grupează după
+155|Fără grupuri
+156|Familie
+157|Tip de plantă
+158|Loc
+159|Colecție
+160|Familie neindicată
+161|Tip neindicat
+162|Loc neindicat
+163|Fără colecție
+164|Sortează după
+165|Cele mai noi
+166|Cele mai vechi
+167|Nume comun
+168|Nume latin
+169|Data observației
+170|Colecții
+171|Toate
+172|Gestionează
+173|Colecții
+174|Colecțiile sunt categoriile tale: o fișă poate fi în mai multe colecții.
+175|Colecție nouă
+176|De ex. Plante de grădină
+177|Adaugă
+178|Numele colecției
+179|Nu ai creat încă nicio colecție.
+180|Există deja o colecție cu acest nume.
+181|Ștergi colecția „{name}”? Fișele nu sunt șterse.
+182|Editează
+183|Editează fișa
+184|Nume și tip
+185|Dacă schimbi numele științific, fișa este marcată ca fiind corectată manual.
+186|Nume comun
+187|Autor
+188|Tip de plantă
+189|Neindicat
+190|Fotografii
+191|Prima fotografie este coperta fișei. Cel mult 10 fotografii.
+192|Parte a plantei
+193|Copertă
+194|Folosește drept copertă
+195|Texte în română
+196|Modificările sunt valabile pentru această limbă. Generarea din nou a textelor din fișă le suprascrie.
+197|Salvează modificările
+198|da, era {name}
+199|Texte editate manual
+200|Copie de rezervă
+201|Fișierul de rezervă conține fișe, fotografii și colecții, nu și cheile. La import pe alt dispozitiv, din fiecare fișă rămâne versiunea editată cel mai recent.
+202|Exportă catalogul
+203|Importă o copie
+204|Copie creată. Fișe: {n}.
+205|Import încheiat: noi {added}, actualizate {updated}, deja prezente {skipped}.
+206|Acest fișier nu este o copie de rezervă Specimen.
+207|Exportul nu este disponibil pe acest dispozitiv.
+208|Fișierul de rezervă nu poate fi scris.
+209|Netoxică potrivit sursei
+210|Slab toxică
+211|Toxică
+212|Puternic toxică
+213|Foarte puternic toxică
+214|Toxică, intensitate necunoscută
+215|Alergenă
+216|Iritantă pentru piele
+217|Fototoxică
+218|Cancerigenă
+219|Toxică pentru ficat
+220|Stimulantă
+221|Estrogenică
+222|Citotoxică
+223|Toxică doar dacă este infestată
+224|pisică
+225|câine
+226|cal
+227|bovine
+228|porci
+229|Se referă la: {list}
+230|Doar plante sălbatice
+231|Părți toxice
+232|Toxine
+233|Sursă
+235|înregistrată ca {name}
+236|Specia lipsește din baza de date TPPT, care acoperă plantele toxice din Europa Centrală. Lipsa din listă nu înseamnă că planta este sigură.
+237|Alte specii din genul {genus} sunt în listă: fii atent.
+238|Nivelurile provin doar din sursa indicată, niciodată de la inteligența artificială, și sunt valabile doar dacă specia este corect identificată. În caz de ingestie sau contact, adresează-te unui medic, unui veterinar sau unui centru de toxicologie.
+239|Alte efecte, fără nivel
+240|Toxicitate pentru oameni
+241|Date de toxicitate: Toxic Plants – PhytoToxins (TPPT) Database, Agroscope, Elveția. Utilizare liberă cu menționarea sursei; utilizarea comercială necesită acordul Agroscope.
+243|Exportă în PDF
+244|Alege ce tipărești și în ce format: previzualizarea arată paginile așa cum vor ieși.
+245|Format
+246|Fișă completă, pentru biblioraft
+247|Fișă completă, compactă
+248|Fișă de cartotecă, față și verso
+249|Fișe
+250|Tot catalogul
+251|Împarte după
+252|Copertă
+253|Index
+254|După numele comun
+255|După numele latin
+256|Separatoare între grupuri
+257|Creează PDF-ul
+258|Tipărește sau salvează ca PDF
+259|Fișe de exportat: {cards}.
+260|Previzualizare
+261|PDF salvat.
+262|Se deschide ecranul de tipărire Android: alege „Salvează ca PDF” sau o imprimantă.
+263|Identificare asistată: nu înlocuiește un specialist.
+264|Specia lipsește din baza TPPT: lipsa nu înseamnă că este sigură.
+265|PDF-ul nu poate fi creat.
+266|Ce este toxic
+267|(nota sursei despre genul {genus})
+268|toxină principală
+269|în amestec
+270|toxină secundară
+271|Sincronizare
+272|Unește catalogul acestui PC cu cel al telefonului, direct prin rețeaua Wi-Fi de acasă, fără internet. Din fiecare fișă rămâne versiunea editată cel mai recent.
+273|Pornește sincronizarea
+274|Oprește
+275|Adresa PC-ului
+276|Cod
+277|Nicio rețea găsită: conectează PC-ul la Wi-Fi.
+278|Pe telefon deschide Setări, Sincronizare, și introdu adresa și codul. PC-ul și telefonul trebuie să fie în aceeași rețea. Serviciul se oprește singur după {minutes} minute. Prima dată, Windows poate cere permisiunea de acces la rețea.
+279|Telefon conectat. Fișe în curs de trimitere: {n}…
+280|Sincronizare încheiată. Fișe primite de la telefon: {n}.
+281|Unește catalogul acestui telefon cu cel al PC-ului, în aceeași rețea Wi-Fi. Pe PC deschide Setări, Sincronizare, și apasă „Pornește”: apar adresa și codul de introdus aici.
+282|Sincronizează cu PC-ul
+283|Se sincronizează…
+284|Sincronizare încheiată. Fișe primite: {received}; trimise: {sent}.
+285|Sincronizare oprită: au sosit cinci coduri greșite. Pornește-o din nou pentru un cod nou.
+286|Sincronizare oprită: timpul a expirat.
+287|Sincronizarea nu mai este activă pe PC. Pornește-o din nou și folosește codul nou.
+288|Adresă nevalidă. Folosește-o pe cea afișată pe PC, de exemplu 192.168.1.20.
+289|Cod greșit. Verifică cele șase cifre afișate pe PC.
+290|PC-ul nu poate fi contactat. Verifică dacă sincronizarea este pornită și dacă ambele dispozitive sunt în aceeași rețea Wi-Fi.
+291|PC-ul a răspuns neașteptat. Verifică dacă cele două aplicații au aceeași versiune.
+292|Portul de sincronizare este deja folosit: închide celelalte ferestre Specimen și încearcă din nou.
+293|Sincronizarea nu poate fi pornită pe acest PC.
+294|A apărut o eroare neașteptată.
+295|Conexiune eșuată. Verifică rețeaua și încearcă din nou.
+296|Serviciul nu a răspuns la timp. Încearcă din nou.
+297|Această imagine nu poate fi citită.
+298|Pl@ntNet a respins cheia. Verific-o în setări.
+299|Limita zilnică Pl@ntNet a fost atinsă. Încearcă mâine.
+300|Pl@ntNet nu a răspuns corect. Încearcă mai târziu.
+301|Gemini a respins cheia. Verific-o în setări.
+302|Modelul Gemini nu există sau nu este disponibil. Alege-l din nou în setări.
+303|Limita Gemini a fost atinsă. Încearcă mai târziu.
+304|Gemini este supraîncărcat acum, inclusiv pe modelele de rezervă. Încearcă peste câteva minute.
+305|Google nu permite folosirea gratuită a Gemini cu această cheie din locația ta. Este nevoie de o cheie cu facturare activată.
+306|Gemini nu a răspuns corect. Încearcă mai târziu.
+307|Gemini a dat un răspuns care nu poate fi citit. Încearcă din nou.
+308|Datele nu pot fi salvate pe acest dispozitiv.
+309|Salvează pentru mai târziu
+310|Salvată printre plantele de identificat.
+311|Nu ai conexiune. Salvează fotografiile pentru mai târziu și identifică-le când revine rețeaua.
+312|De identificat
+313|Fotografii salvate fără nume. Deschide una când ești online ca să o identifici.
+314|Folosește poziția mea
+315|Elimină poziția
+316|Se caută poziția…
+317|Coordonate
+318|Deschide pe hartă
+319|Poziție indisponibilă. Verifică dacă localizarea este pornită și permisă pentru Specimen.
+320|Ghid pas cu pas
+321|Obține cele două chei gratuite
+322|Durează cam cinci minute și se face o singură dată. Ai nevoie de o adresă de e-mail și de un cont Google.
+323|Cheia 1 — Pl@ntNet
+324|Deschide my.plantnet.org și creează un cont gratuit cu adresa ta de e-mail.
+325|Confirmă e-mailul primit și intră în cont.
+326|În contul tău, deschide secțiunea de chei API și copiază cheia: un șir lung de litere și cifre.
+327|Lipește-o aici și apasă Testează.
+328|Cheia 2 — Gemini
+329|Deschide Google AI Studio și intră cu un cont Google. Google cere să ai cel puțin 18 ani.
+330|Deschide pagina de chei API și creează o cheie nouă. Nivelul gratuit nu cere nicio plată.
+331|Copiază cheia, lipește-o aici și apasă Testează.
+332|Ambele chei sunt salvate. Poți identifica prima ta plantă.
+333|Cheile sunt personale: nu le da nimănui. Rămân doar pe acest dispozitiv.
+334|Toxică pentru
+335|Toate plantele
+336|Oameni
+337|Test
+338|Compară
+339|Glosar
+340|Întrebări din propriile tale fișe. Funcționează fără rețea.
+341|Testul are nevoie de cel puțin 4 fișe identificate.
+342|Ce plantă este aceasta?
+343|Din ce familie face parte {name}?
+344|Cât de toxică este {name} pentru oameni, potrivit sursei?
+345|Întrebarea {n} din {total}
+346|Corect.
+347|Greșit. Răspunsul este: {answer}
+348|Înainte
+349|Rezultat: {score} din {total}
+350|Test nou
+351|Deschide fișa
+352|Alege două fișe: rândurile diferite sunt evidențiate.
+353|Alege o fișă
+354|Pentru comparație sunt necesare cel puțin 2 fișe.
+355|Caută un termen
+356|Glosarul este disponibil doar în italiană și engleză.
+357|Surse și citare
+358|Textele descriptive sunt scrise de inteligența artificială: verifică-le în aceste surse înainte de a le cita.
+359|Citare
+360|Copiază
+361|Copiat.
+362|Fișa Specimen nr. {number}
+363|Observație: {when}
+364|Identificare: {method}
+365|Toxicitate: TPPT Database, Agroscope (Günthardt et al., 2018), doi:10.1021/acs.jafc.8b01639
+366|Accesat la {date}
+367|Rezumat și tabel al speciilor
+368|Raport de observații
+369|Specii
+370|Familii
+371|Toxice pentru oameni sau animale
+372|Perioadă
+373|Exportă tabelul (CSV)
+374|Un tabel cu toate fișele, pentru Excel sau alt program de calcul tabelar.
+375|Tabel creat. Rânduri: {n}.
+376|Note de teren
+377|În floare
+378|Cu fructe
+379|Înălțime estimată
+380|De ex. 1,5 m
+381|Mediu observat
+382|Pădure
+383|Pajiște
+384|Zonă umedă sau apă
+385|Teren cultivat
+386|Grădină sau oraș
+387|Stânci sau ziduri
+388|Litoral sau dune

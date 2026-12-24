@@ -1,6 +1,6 @@
 {
   "name": "specimen",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Specimen — schedario botanico: riconosce le piante da foto e ne crea la scheda.",
   "author": "Nobuscimmia / artianova",
   "private": true,

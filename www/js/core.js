@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const S = (window.Specimen = { version: '0.8.0', views: {} });
+  const S = (window.Specimen = { version: '0.8.1', views: {} });
 
   /* Crea un elemento DOM. I figli testuali sono sempre inseriti come testo. */
   S.h = function (tag, attrs, ...kids) {

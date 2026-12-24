@@ -11,7 +11,7 @@ Fotografi una pianta, due sistemi indipendenti la riconoscono, tu confermi e la 
 
 [**⬇ Scarica per Windows e Android**](../../releases/latest) · [Come si usa](#come-si-usa)
 
-![Versione](https://img.shields.io/badge/versione-0.8.0-22452F)
+![Versione](https://img.shields.io/badge/versione-0.8.1-22452F)
 ![Windows](https://img.shields.io/badge/Windows-Electron-47848F?logo=electron&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Lingue](https://img.shields.io/badge/lingue-15-22452F)
@@ -59,7 +59,7 @@ Non c'è un server né un account Specimen: schede e foto restano sul tuo dispos
 <img src="docs/screenshots/phone_photos_it.jpg" width="205" alt="Foto guidate sul telefono"> <img src="docs/screenshots/phone_result_it.jpg" width="205" alt="Risultato del riconoscimento"> <img src="docs/screenshots/phone_catalogue_it.jpg" width="205" alt="Catalogo sul telefono"> <img src="docs/screenshots/phone_toxicity_it.jpg" width="205" alt="Tossicità sul telefono">
 </p>
 
-<p align="center"><img src="docs/screenshots/pdf_en.jpg" width="860" alt="PDF: scheda A4 e cartoncino A6 fronte e retro"></p>
+<p align="center"><img src="docs/screenshots/pdf_it.jpg" width="860" alt="PDF: scheda A4 e cartoncino A6 fronte e retro"></p>
 
 <p align="center"><sub>Le piante in queste immagini sono disegni fatti per questa pagina, con dati di esempio e riconoscimento simulato.</sub></p>
 
@@ -67,7 +67,7 @@ Non c'è un server né un account Specimen: schede e foto restano sul tuo dispos
 
 ### Windows
 
-1. Apri la pagina **[Releases](../../releases/latest)** e scarica **`Specimen-0.8.0-setup.exe`**.
+1. Apri la pagina **[Releases](../../releases/latest)** e scarica **`Specimen-0.8.1-setup.exe`**.
 2. Fai doppio clic. Il file non ha una firma digitale, quindi può comparire *«PC protetto da Windows»*:
    clicca **Ulteriori informazioni → Esegui comunque**.
 3. Scegli per chi installarlo e la cartella, poi **Installa**.
@@ -75,7 +75,8 @@ Non c'è un server né un account Specimen: schede e foto restano sul tuo dispos
 
 ### Android (8.0 o successivo)
 
-1. Dal telefono apri la pagina **[Releases](../../releases/latest)** e scarica **`Specimen-0.8.0.apk`**.
+1. Dal telefono apri la pagina **[Releases](../../releases/latest)** e scarica **`Specimen-0.8.0.apk`**
+   (la 0.8.1 corregge solo i PDF su Windows, quindi l'app Android è ancora la 0.8.0; le due versioni si sincronizzano fra loro).
 2. Tocca il file scaricato. Se Android lo chiede, permetti al browser di *installare app sconosciute*, poi torna indietro e tocca **Installa**.
 3. Se Play Protect avvisa che non conosce l'app, scegli di installarla comunque: non arriva dal Play Store.
 4. Consenti la fotocamera quando lo chiede. La posizione è facoltativa.
@@ -121,9 +122,8 @@ Fallo ogni tanto: non esiste un'altra copia.
 - Le chiavi sono salvate in chiaro sul dispositivo e non entrano mai nei backup né nella sincronizzazione.
 - Il traffico della sincronizzazione non è cifrato: usala in casa, non su Wi-Fi pubblici.
 
-## Limiti noti della 0.8.0
+## Limiti noti
 
-- I PDF creati dal PC hanno i margini color crema invece che bianchi.
 - Le 13 lingue diverse da italiano e inglese sono tradotte in automatico; le note di tossicità esistono solo in italiano e inglese.
 - Il TPPT copre soprattutto le piante dell'Europa centrale e dà di rado il dettaglio per singola specie animale.
 - Provati su Windows con dati di esempio: catalogo, PDF, sincronizzazione e riconoscimento simulato. Stampa PDF, GPS e

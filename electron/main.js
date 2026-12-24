@@ -12,13 +12,15 @@ const ALLOWED_HOSTS = new Set(['my-api.plantnet.org', 'generativelanguage.google
 const EXTERNAL_HOSTS = new Set(['my.plantnet.org', 'aistudio.google.com', 'www.openstreetmap.org', 'www.gbif.org', 'powo.science.kew.org']);
 const isExternal = (host) => EXTERNAL_HOSTS.has(host) || /^[a-z]{2,3}\.wikipedia\.org$/.test(host);
 
+const WINDOW_BACKGROUND = '#f4f0e4';
+
 function createWindow() {
   const win = new BrowserWindow({
     width: 1180,
     height: 840,
     minWidth: 380,
     minHeight: 560,
-    backgroundColor: '#f4f0e4',
+    backgroundColor: WINDOW_BACKGROUND,
     title: 'Specimen',
     autoHideMenuBar: true,
     webPreferences: {
@@ -91,7 +93,14 @@ ipcMain.handle('pdf:save', async (event, req) => {
   if (!win) return { saved: false, error: 'window' };
   const name = String((req && req.name) || 'Specimen.pdf').replace(/[\\/:*?"<>|]+/g, ' ').slice(0, 120);
   try {
-    const data = await event.sender.printToPDF({ printBackground: true, preferCSSPageSize: true });
+    /* Lo sfondo della finestra riempie anche i margini del foglio: durante la stampa deve essere bianco. */
+    let data;
+    win.setBackgroundColor('#ffffff');
+    try {
+      data = await event.sender.printToPDF({ printBackground: true, preferCSSPageSize: true });
+    } finally {
+      if (!win.isDestroyed()) win.setBackgroundColor(WINDOW_BACKGROUND);
+    }
     const target = pdfTarget
       ? { canceled: false, filePath: pdfTarget }
       : await dialog.showSaveDialog(win, { defaultPath: path.join(app.getPath('documents'), name), filters: [{ name: 'PDF', extensions: ['pdf'] }] });

@@ -11,7 +11,7 @@ Photograph a plant, two independent systems recognise it, you confirm, and the c
 
 [**⬇ Download for Windows and Android**](../../releases/latest) · [How to use it](#how-to-use-it)
 
-![Version](https://img.shields.io/badge/version-0.8.0-22452F)
+![Version](https://img.shields.io/badge/version-0.8.1-22452F)
 ![Windows](https://img.shields.io/badge/Windows-Electron-47848F?logo=electron&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-15-22452F)
@@ -67,7 +67,7 @@ There is no server and no Specimen account: cards and photos stay on your device
 
 ### Windows
 
-1. Open the **[Releases](../../releases/latest)** page and download **`Specimen-0.8.0-setup.exe`**.
+1. Open the **[Releases](../../releases/latest)** page and download **`Specimen-0.8.1-setup.exe`**.
 2. Double-click it. The file is not code-signed, so Windows may show *"Windows protected your PC"*:
    click **More info → Run anyway**.
 3. Choose who to install it for and the folder, then **Install**.
@@ -75,7 +75,8 @@ There is no server and no Specimen account: cards and photos stay on your device
 
 ### Android (8.0 or newer)
 
-1. On the phone, open the **[Releases](../../releases/latest)** page and download **`Specimen-0.8.0.apk`**.
+1. On the phone, open the **[Releases](../../releases/latest)** page and download **`Specimen-0.8.0.apk`**
+   (0.8.1 only fixes PDFs on Windows, so the Android app is still 0.8.0; the two versions sync with each other).
 2. Tap the downloaded file. If Android asks, allow your browser to *install unknown apps*, then go back and tap **Install**.
 3. If Play Protect warns that it doesn't know the app, choose to install it anyway: it does not come from the Play Store.
 4. Allow the camera when asked. The position is optional.
@@ -121,9 +122,8 @@ Do it now and then: there is no copy anywhere else.
 - Your keys are stored unencrypted on the device, and are never included in backups or sync.
 - Sync traffic is not encrypted: use it at home, not on public Wi-Fi.
 
-## Known limits of 0.8.0
+## Known limits
 
-- PDFs made on the PC have cream-coloured page margins instead of white.
 - The 13 languages other than Italian and English are machine-translated; toxicity notes exist only in Italian and English.
 - TPPT mainly covers plants of Central Europe, and rarely gives details for each animal species.
 - Tested on Windows with sample data: catalogue, PDF export, sync and simulated recognition. PDF printing, GPS and sync
